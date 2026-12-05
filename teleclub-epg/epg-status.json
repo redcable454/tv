@@ -1,9 +1,9 @@
 {
   "channels": 322,
-  "programmes": 18975,
+  "programmes": 18702,
   "channels_with_programmes": 322,
-  "real_epg_channels": 155,
-  "generic_epg_channels": 167,
+  "real_epg_channels": 154,
+  "generic_epg_channels": 168,
   "missing_epg_channels": 0,
   "generic_channel_ids": [
     "Juntos-tv.teleclub",
@@ -32,6 +32,7 @@
     "custom-1025",
     "custom-1040",
     "custom-1041",
+    "custom-1042",
     "custom-1065",
     "custom-1067",
     "custom-1102",
@@ -214,6 +215,10 @@
     {
       "id": "custom-1025",
       "name": "AZTECA CLICK"
+    },
+    {
+      "id": "custom-1042",
+      "name": "AZTECA DEPORTES"
     },
     {
       "id": "regional-bella-abanquina-tv.teleclub",
