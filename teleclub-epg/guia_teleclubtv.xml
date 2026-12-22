@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv source-info-name="EPGShare01 PE1 + GatoTV fallback" source-info-url="https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz" generator-info-name="TeleclubTV Auto EPG" generated-at="2026-12-22T15:39:00.003846+00:00" radio-la-zona-updated-at="2026-12-22T15:39:00.208194+00:00" secondary-source-info-url="https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz https://cdn.epg.guru/7dayiptv/Peru.xml https://iptv-epg.org/files/epg-pe.xml https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz https://epg.programadorx.cl/mdiaz/gratis.xml">
+<tv source-info-name="EPGShare01 PE1 + GatoTV fallback" source-info-url="https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz" generator-info-name="TeleclubTV Auto EPG" generated-at="2026-12-22T21:16:44.896130+00:00" radio-la-zona-updated-at="2026-12-22T21:16:45.201966+00:00" secondary-source-info-url="https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz https://cdn.epg.guru/7dayiptv/Peru.xml https://iptv-epg.org/files/epg-pe.xml https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz https://epg.programadorx.cl/mdiaz/gratis.xml">
   <channel id="latina.teleclub">
     <display-name lang="es">2 CABLE | LATINA HD</display-name>
     <icon src="https://i.imgur.com/nNgUzVM_d.png" />
@@ -24904,12 +24904,6 @@ Sin perder de vista la confianza en Dios, Joe Flores nos ayuda a entender la imp
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261222070000 -0300" stop="20261222080000 -0300" channel="custom-1085">
-    <title>Sin información</title>
-  </programme>
-  <programme start="20261222070000 -0300" stop="20261222080000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
   <programme start="20261222070000 -0300" stop="20261222080000 -0300" channel="nacional-tv.teleclub">
     <title lang="es">Canal 5 noticias</title>
     <desc lang="es">Espacio de noticias con la mejor información para arrancar la jornada.</desc>
@@ -25975,30 +25969,6 @@ Un amplio recorrido que muestra en profundidad la vida de la virgen María, desd
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261222073917 -0300" stop="20261222080000 -0300" channel="208dtv.cl">
-    <title>Cartas de amor</title>
-  </programme>
-  <programme start="20261222073917 -0300" stop="20261222075600 -0300" channel="589">
-    <title>Spa X</title>
-  </programme>
-  <programme start="20261222073917 -0300" stop="20261222090000 -0300" channel="590">
-    <title>My Girlfriend Is a Freak in a Good Way</title>
-  </programme>
-  <programme start="20261222073917 -0300" stop="20261222093000 -0300" channel="custom-1233">
-    <title>Gran Piemonte</title>
-  </programme>
-  <programme start="20261222073917 -0300" stop="20261222075526 -0300" channel="fmh-family.teleclub">
-    <title>Arthur y los Minimoys</title>
-  </programme>
-  <programme start="20261222073917 -0300" stop="20261222081728 -0300" channel="fmh-movies.teleclub">
-    <title>Los Inmortales</title>
-  </programme>
-  <programme start="20261222073917 -0300" stop="20261222120000 -0300" channel="movistar.lch7110">
-    <title>PBO Matinal</title>
-  </programme>
-  <programme start="20261222073917 -0300" stop="20261222074500 -0300" channel="trivu-tv.teleclub">
-    <title>RT Reporta</title>
-  </programme>
   <programme start="20261222074000 +0000" stop="20261222080000 +0000" channel="207dtv">
     <title lang="es">Clientes en furia</title>
     <sub-title lang="es">Propietario vs. reparador</sub-title>
@@ -26129,9 +26099,6 @@ Tras la muerte de su abuela, Ángela Herrera, una ingeniera agrícola apasionada
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222074500 -0300" stop="20261222080000 -0300" channel="trivu-tv.teleclub">
-    <title>RT Reporta</title>
   </programme>
   <programme start="20261222074500 -0600" stop="20261222092000 -0600" channel="custom-1231">
     <title lang="es">Uno</title>
@@ -26398,12 +26365,6 @@ Exploramos la historia del oscuro arte del espionaje. Conocemos los escalofriant
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261222075600 -0300" stop="20261222082200 -0300" channel="589">
-    <title>Spa X</title>
-  </programme>
-  <programme start="20261222075657 -0300" stop="20261222092508 -0300" channel="fmh-family.teleclub">
-    <title>PINOCCHIO Part  2</title>
   </programme>
   <programme start="20261222075700 +0000" stop="20261222080100 +0000" channel="custom-1220">
     <title lang="es">Cierra tus ojos</title>
@@ -26850,15 +26811,6 @@ Espacio que aborda las informaciones católicas del mundo, incluye también repo
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261222080000 -0300" stop="20261222083000 -0300" channel="208dtv.cl">
-    <title>A Big Affair</title>
-  </programme>
-  <programme start="20261222080000 -0300" stop="20261222090000 -0300" channel="custom-1085">
-    <title>Sin información</title>
-  </programme>
-  <programme start="20261222080000 -0300" stop="20261222090000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
   <programme start="20261222080000 -0300" stop="20261222090000 -0300" channel="nacional-tv.teleclub">
     <title lang="es">5 sentidos</title>
     <desc lang="es">Cada mañana nos tomamos el tiempo necesario para profundizar en los temas que importan.</desc>
@@ -26873,9 +26825,6 @@ Espacio que aborda las informaciones católicas del mundo, incluye también repo
     <category lang="es">Noticiero</category>
     <icon src="http://www.reportv.com.ar/buscador/img/Programas/55555181.jpg" />
     <country lang="es">Uruguay</country>
-  </programme>
-  <programme start="20261222080000 -0300" stop="20261222081500 -0300" channel="trivu-tv.teleclub">
-    <title>Hey Bear</title>
   </programme>
   <programme start="20261222080000 -0600" stop="20261222090000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Occidente</title>
@@ -27195,9 +27144,6 @@ Un programa que presenta los temas musicales más destadacados y que son tendenc
       <value>TVG</value>
     </rating>
   </programme>
-  <programme start="20261222081500 -0300" stop="20261222083000 -0300" channel="trivu-tv.teleclub">
-    <title>Hey Bear</title>
-  </programme>
   <programme start="20261222081600 +0000" stop="20261222090000 +0000" channel="custom-1058">
     <title lang="es">Guerra de pasteles</title>
     <sub-title lang="es">Roald Dahl</sub-title>
@@ -27225,9 +27171,6 @@ Un programa que presenta los temas musicales más destadacados y que son tendenc
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222081728 -0300" stop="20261222100157 -0300" channel="fmh-movies.teleclub">
-    <title>Los Otros</title>
   </programme>
   <programme start="20261222081800 +0000" stop="20261222082900 +0000" channel="disney-chanel.teleclub">
     <title lang="es">Star vs. las fuerzas del mal</title>
@@ -27296,9 +27239,6 @@ Un programa que presenta los temas musicales más destadacados y que son tendenc
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261222082200 -0300" stop="20261222084800 -0300" channel="589">
-    <title>Spa X</title>
   </programme>
   <programme start="20261222082500 +0000" stop="20261222084500 +0000" channel="207dtv">
     <title lang="es">Ira en el camino</title>
@@ -27689,12 +27629,6 @@ En Lima, vivió una gran santa, llamada Santa Rosa de Lima, que convirtió su ca
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261222083000 -0300" stop="20261222090000 -0300" channel="208dtv.cl">
-    <title>Design House</title>
-  </programme>
-  <programme start="20261222083000 -0300" stop="20261222084500 -0300" channel="trivu-tv.teleclub">
-    <title>Hey Bear</title>
-  </programme>
   <programme start="20261222083000 -0600" stop="20261222090000 -0600" channel="custom-1074">
     <title lang="es">Agronoticias Sie7e</title>
   </programme>
@@ -27976,9 +27910,6 @@ Disfrute de los mejores videos musicales.</desc>
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261222084500 -0300" stop="20261222090000 -0300" channel="trivu-tv.teleclub">
-    <title>Hey Bear</title>
-  </programme>
   <programme start="20261222084600 +0000" stop="20261222090000 +0000" channel="custom-1243">
     <title>Hermano de Jorel</title>
     <sub-title>Juju y la flor celestial</sub-title>
@@ -28017,9 +27948,6 @@ Disfrute de los mejores videos musicales.</desc>
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222084800 -0300" stop="20261222091400 -0300" channel="589">
-    <title>SexArt</title>
   </programme>
   <programme start="20261222085000 +0000" stop="20261222094000 +0000" channel="892mvstr.cl">
     <title>Almas heridas</title>
@@ -28733,12 +28661,6 @@ La Madre Angélica aborda las Bienaventuranzas como decisiones que cada uno de n
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261222090000 -0300" stop="20261222093000 -0300" channel="208dtv.cl">
-    <title>V de venganza</title>
-  </programme>
-  <programme start="20261222090000 -0300" stop="20261222102700 -0300" channel="590">
-    <title>Mamis con curvas cmen jóvenes</title>
-  </programme>
   <programme start="20261222090000 -0300" stop="20261222130000 -0300" channel="760dtv.cl">
     <title lang="es">Despierta América</title>
     <desc lang="es">Revista matutina con noticias, temas de actualidad, reportajes de farándula y música.</desc>
@@ -28759,12 +28681,6 @@ La Madre Angélica aborda las Bienaventuranzas como decisiones que cada uno de n
     <icon src="http://www.reportv.com.ar/buscador/img/Programas/12750563.jpg" />
     <country lang="es">EE. UU</country>
   </programme>
-  <programme start="20261222090000 -0300" stop="20261222100000 -0300" channel="custom-1085">
-    <title>Sin información</title>
-  </programme>
-  <programme start="20261222090000 -0300" stop="20261222100000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
   <programme start="20261222090000 -0300" stop="20261222103000 -0300" channel="nacional-tv.teleclub">
     <title lang="es">Deportes 5</title>
     <desc lang="es">Un programa de difusión, profundización e intercambio sobre el deporte uruguayo Con criterios que promueven la visibilización de todas las competencias y sus protagonistas, colocando a las y los deportistas en el centro.</desc>
@@ -28777,9 +28693,6 @@ La Madre Angélica aborda las Bienaventuranzas como decisiones que cada uno de n
     <category lang="es">Deportivo</category>
     <icon src="http://www.reportv.com.ar/buscador/img/Programas/55555178.jpg" />
     <country lang="es">Uruguay</country>
-  </programme>
-  <programme start="20261222090000 -0300" stop="20261222091500 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
   </programme>
   <programme start="20261222090000 -0600" stop="20261222094800 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
     <title lang="es">Códigos y Conspiraciones</title>
@@ -28990,9 +28903,6 @@ La Madre Angélica aborda las Bienaventuranzas como decisiones que cada uno de n
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261222091400 -0300" stop="20261222093700 -0300" channel="589">
-    <title>Neighborhood Rumors</title>
-  </programme>
   <programme start="20261222091500 +0000" stop="20261222100000 +0000" channel="custom-1063">
     <title lang="es">Diamond Rush - Part 1</title>
     <desc lang="es">Diamonds: Symbols of love, power and eternity — yet they're nothing more than compressed carbon. Brilliant marketing turned this gemstone into an object of desire.</desc>
@@ -29017,9 +28927,6 @@ La Madre Angélica aborda las Bienaventuranzas como decisiones que cada uno de n
     <episode-num system="xmltv_ns">2025.1221.</episode-num>
     <episode-num system="original-air-date">2010-11-22 00:00:00</episode-num>
     <previously-shown start="20101122000000" />
-  </programme>
-  <programme start="20261222091500 -0300" stop="20261222093000 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
   </programme>
   <programme start="20261222091700 +0000" stop="20261222092900 +0000" channel="food-network.teleclub">
     <title lang="es">El mundo de Craig</title>
@@ -29269,9 +29176,6 @@ Vive el detrás de escena de las mejores películas de acción. Desde tiroteos d
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261222092616 -0300" stop="20261222104938 -0300" channel="fmh-family.teleclub">
-    <title>Llegó el Recreo </title>
   </programme>
   <programme start="20261222092800 +0000" stop="20261222093400 +0000" channel="custom-1220">
     <title lang="es">LaLe Ki LoLu</title>
@@ -29548,15 +29452,6 @@ Mother looks at Luke 7:36-50- where the sinful woman with the perfume jar showed
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261222093000 -0300" stop="20261222100000 -0300" channel="208dtv.cl">
-    <title>Los últimos camarones</title>
-  </programme>
-  <programme start="20261222093000 -0300" stop="20261222103000 -0300" channel="custom-1233">
-    <title>Criterium de Singapur</title>
-  </programme>
-  <programme start="20261222093000 -0300" stop="20261222094500 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261222093000 -0600" stop="20261222094400 -0600" channel="330dtv.co">
     <title lang="es">Hello Kitty Super Style!</title>
     <sub-title lang="es">Nace una Estrella</sub-title>
@@ -29620,9 +29515,6 @@ La tienda hace negocios con todo tipo de transportes. Chum idea un plan para ser
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261222093700 -0300" stop="20261222100200 -0300" channel="589">
-    <title>Tramas Ardientes</title>
   </programme>
   <programme start="20261222093900 +0000" stop="20261222094100 +0000" channel="custom-1220">
     <title lang="es">Canciones &amp; rimas</title>
@@ -29790,9 +29682,6 @@ Espacio músical para poner de todo, siempre éxitos, pero pueden ser de ayer, h
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222094500 -0300" stop="20261222100000 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
   </programme>
   <programme start="20261222094700 +0000" stop="20261222103200 +0000" channel="custom-1224">
     <title lang="es">El chico de oro</title>
@@ -30547,18 +30436,6 @@ Edgar Muñoz es un cantautor católico mexicano, reconocido por su labor de evan
     <desc lang="es">Programación oficial publicada en visionsurtv.pe/programacion/ Horario de Perú (America/Lima). La programación puede cambiar sin previo aviso.</desc>
     <category lang="es">Magazine</category>
   </programme>
-  <programme start="20261222100000 -0300" stop="20261222121000 -0300" channel="208dtv.cl">
-    <title>La revolución de Jesús</title>
-  </programme>
-  <programme start="20261222100000 -0300" stop="20261222110000 -0300" channel="custom-1085">
-    <title>Sin información</title>
-  </programme>
-  <programme start="20261222100000 -0300" stop="20261222110000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
-  <programme start="20261222100000 -0300" stop="20261222101500 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261222100000 -0600" stop="20261222110000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Estelar</title>
   </programme>
@@ -30588,9 +30465,6 @@ Edgar Muñoz es un cantautor católico mexicano, reconocido por su labor de evan
   <programme start="20261222100000 -0600" stop="20261222100500 -0600" channel="custom-1339">
     <title lang="es">Avance Informativo</title>
   </programme>
-  <programme start="20261222100157 -0300" stop="20261222113236 -0300" channel="fmh-movies.teleclub">
-    <title>Los Picapiedra</title>
-  </programme>
   <programme start="20261222100200 +0000" stop="20261222101500 +0000" channel="custom-1063">
     <title lang="es">Sports Life</title>
     <desc lang="es">Donjeta Sadiku is a supremely talented boxer with multiple titles to her name. But there is a problem: Donjeta comes from Kosovo, a state whose sovereignty many other countries refuse to recognize. That means she can't compete everywhere, which is impacting her international career. Donjeta doesn't only face opposition in the ring, but also outside of it due to politics.</desc>
@@ -30608,9 +30482,6 @@ Edgar Muñoz es un cantautor católico mexicano, reconocido por su labor de evan
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222100200 -0300" stop="20261222113200 -0300" channel="589">
-    <title>Stepmom Helped Me Bang My First Boy</title>
   </programme>
   <programme start="20261222100400 +0000" stop="20261222104900 +0000" channel="custom-1054">
     <title lang="es">Nuestro hogar frente al lago: renovación</title>
@@ -30975,9 +30846,6 @@ Edgar Muñoz es un cantautor católico mexicano, reconocido por su labor de evan
       <quality>HDTV</quality>
     </video>
   </programme>
-  <programme start="20261222101500 -0300" stop="20261222103000 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261222101500 -0600" stop="20261222114000 -0600" channel="custom-1337">
     <title lang="es">Banda y Max</title>
   </programme>
@@ -31127,9 +30995,6 @@ Rick examina el artículo más caro y único del programa: la moneda doble aguil
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261222102700 -0300" stop="20261222115600 -0300" channel="590">
-    <title>Obsesión</title>
   </programme>
   <programme start="20261222102900 +0000" stop="20261222105800 +0000" channel="disney-chanel.teleclub">
     <title lang="es">Phineas y Ferb</title>
@@ -31539,9 +31404,6 @@ Observa todos los productos electrodomésticos que dominan el mercado actual y q
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261222103000 -0300" stop="20261222130000 -0300" channel="custom-1233">
-    <title>Supercoppa, Finale</title>
-  </programme>
   <programme start="20261222103000 -0300" stop="20261222120000 -0300" channel="nacional-tv.teleclub">
     <title lang="es">El recreo</title>
     <desc lang="es">Ana Laura Barreto y Leo Lorenzo presentan las recetas más ricas y los tips para una alimentación saludable A su vez, el público recibe tips para mejorar lacalidad de vida y los mejores recorridos por la capital junto a Virna Castelli.</desc>
@@ -31554,9 +31416,6 @@ Observa todos los productos electrodomésticos que dominan el mercado actual y q
     <category lang="es">Cocina</category>
     <icon src="http://www.reportv.com.ar/buscador/img/Programas/1948533694.jpg" />
     <country lang="es">Uruguay</country>
-  </programme>
-  <programme start="20261222103000 -0300" stop="20261222104500 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
   </programme>
   <programme start="20261222103000 -0600" stop="20261222110000 -0600" channel="custom-1042">
     <title lang="es">FIBA 3X3 Hong Kong</title>
@@ -31837,9 +31696,6 @@ La mejor playlist que puedes escuchar, un poco de todo de tus canciones y artist
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261222104500 -0300" stop="20261222110000 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261222104500 -0600" stop="20261222110000 -0600" channel="custom-1339">
     <title lang="es">Asquerosamente rico</title>
   </programme>
@@ -31930,9 +31786,6 @@ La mejor playlist que puedes escuchar, un poco de todo de tus canciones y artist
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261222105048 -0300" stop="20261222121648 -0300" channel="fmh-family.teleclub">
-    <title>Saul The Journey to Damascus</title>
   </programme>
   <programme start="20261222105100 +0000" stop="20261222120000 +0000" channel="202dtv.pe">
     <title lang="es">Castle</title>
@@ -32789,15 +32642,6 @@ Sin perder de vista la confianza en Dios, Joe Flores nos ayuda a entender la imp
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261222110000 -0300" stop="20261222120000 -0300" channel="custom-1085">
-    <title>Sin información</title>
-  </programme>
-  <programme start="20261222110000 -0300" stop="20261222120000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
-  <programme start="20261222110000 -0300" stop="20261222111500 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261222110000 -0600" stop="20261222120000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Occidente</title>
   </programme>
@@ -33077,9 +32921,6 @@ Los milagros de la virgen de Guadalupe se traducen en historias de amor, esperan
     <rating system="MJColombia">
       <value>+18</value>
     </rating>
-  </programme>
-  <programme start="20261222111500 -0300" stop="20261222113000 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
   </programme>
   <programme start="20261222111600 +0000" stop="20261222120000 +0000" channel="custom-1224">
     <title lang="es">Quiéreme siempre</title>
@@ -33659,9 +33500,6 @@ La ideología de género ha dejado de ser solo un movimiento de ideas para conve
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261222113000 -0300" stop="20261222114500 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261222113000 -0600" stop="20261222120000 -0600" channel="custom-1074">
     <title lang="es">Empresarios del Campo</title>
   </programme>
@@ -33696,12 +33534,6 @@ La ideología de género ha dejado de ser solo un movimiento de ideas para conve
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222113200 -0300" stop="20261222130200 -0300" channel="589">
-    <title>19+ Big Dong Addicts</title>
-  </programme>
-  <programme start="20261222113236 -0300" stop="20261222133932 -0300" channel="fmh-movies.teleclub">
-    <title>Los secretos del poder</title>
   </programme>
   <programme start="20261222113300 +0000" stop="20261222121800 +0000" channel="custom-1058">
     <title lang="es">Todos contra la chef Alex</title>
@@ -33922,9 +33754,6 @@ La ideología de género ha dejado de ser solo un movimiento de ideas para conve
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261222114500 -0300" stop="20261222120000 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261222114600 +0000" stop="20261222123500 +0000" channel="ANIMAL.PLANET.HD.(Animal.Planet.HD).pe">
     <title lang="es">Guardianes al rescate</title>
     <sub-title lang="es">Bajo vigilancia</sub-title>
@@ -34029,9 +33858,6 @@ La ideología de género ha dejado de ser solo un movimiento de ideas para conve
     <rating system="MJColombia">
       <value>AGE228</value>
     </rating>
-  </programme>
-  <programme start="20261222115600 -0300" stop="20261222132400 -0300" channel="590">
-    <title>A ellas les gusta por atrás</title>
   </programme>
   <programme start="20261222115700 +0000" stop="20261222120200 +0000" channel="custom-1220">
     <title lang="es">Bienvenidos a la isla</title>
@@ -34735,15 +34561,6 @@ Sé parte de esta meditación sobre la vida de Jesús desde su oración en el Hu
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261222120000 -0300" stop="20261222130000 -0300" channel="custom-1085">
-    <title>Sin información</title>
-  </programme>
-  <programme start="20261222120000 -0300" stop="20261222130000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
-  <programme start="20261222120000 -0300" stop="20261222160000 -0300" channel="movistar.lch7110">
-    <title>Héctor Felipe en PBO</title>
-  </programme>
   <programme start="20261222120000 -0300" stop="20261222140000 -0300" channel="nacional-tv.teleclub">
     <title lang="es">Noticias 5 - Segunda edición</title>
     <title lang="xx">Segunda edición</title>
@@ -34756,9 +34573,6 @@ Sé parte de esta meditación sobre la vida de Jesús desde su oración en el Hu
     <category lang="es">Noticiero</category>
     <icon src="http://www.reportv.com.ar/buscador/img/Programas/53119135.jpg" />
     <country lang="es">Uruguay</country>
-  </programme>
-  <programme start="20261222120000 -0300" stop="20261222121500 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
   </programme>
   <programme start="20261222120000 -0600" stop="20261222123000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">100% Fitness</title>
@@ -34939,9 +34753,6 @@ Sé parte de esta meditación sobre la vida de Jesús desde su oración en el Hu
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261222121000 -0300" stop="20261222134500 -0300" channel="208dtv.cl">
-    <title>Gingerbread Miracle</title>
-  </programme>
   <programme start="20261222121200 +0000" stop="20261222121300 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">Pequeñas historias de Bluey</title>
     <sub-title lang="es">Phoney</sub-title>
@@ -35107,9 +34918,6 @@ En el episodio más atípico de todas las temporadas, el equipo de la casa de em
     <episode-num system="original-air-date">2014-09-12 00:00:00</episode-num>
     <previously-shown start="20140912000000" />
   </programme>
-  <programme start="20261222121500 -0300" stop="20261222123000 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261222121600 +0000" stop="20261222122700 +0000" channel="food-network.teleclub">
     <title lang="es">Los jóvenes titanes en acción</title>
     <sub-title lang="es">Queso del desayuno</sub-title>
@@ -35147,9 +34955,6 @@ En el episodio más atípico de todas las temporadas, el equipo de la casa de em
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261222121802 -0300" stop="20261222134453 -0300" channel="fmh-family.teleclub">
-    <title>Operacion Artico</title>
   </programme>
   <programme start="20261222121900 +0000" stop="20261222122500 +0000" channel="custom-1220">
     <title lang="es">Mini Matinee</title>
@@ -35703,9 +35508,6 @@ El Padre Luís Eduardo Rodríguez Rodríguez, nos lleva por un viaje alrededor d
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261222123000 -0300" stop="20261222124500 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261222123000 -0600" stop="20261222130000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Expresiones</title>
   </programme>
@@ -36015,9 +35817,6 @@ El Padre Luís Eduardo Rodríguez Rodríguez, nos lleva por un viaje alrededor d
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222124500 -0300" stop="20261222130000 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
   </programme>
   <programme start="20261222124500 -0600" stop="20261222134500 -0600" channel="custom-1254">
     <title lang="es">Carmen Gloria Fuerte y claro</title>
@@ -36786,14 +36585,8 @@ El Santo Sacrificio de la Misa desde la Capilla de EWTN, con los cantos gregoria
   <programme start="20261222130000 -0300" stop="20261222140000 -0300" channel="custom-1085">
     <title>Sin información</title>
   </programme>
-  <programme start="20261222130000 -0300" stop="20261222133000 -0300" channel="custom-1233">
-    <title>Sakai</title>
-  </programme>
   <programme start="20261222130000 -0300" stop="20261222140000 -0300" channel="custom-1334">
     <title>Programación Infantil</title>
-  </programme>
-  <programme start="20261222130000 -0300" stop="20261222131500 -0300" channel="trivu-tv.teleclub">
-    <title>Mundo esotérico</title>
   </programme>
   <programme start="20261222130000 -0600" stop="20261222132400 -0600" channel="330dtv.co">
     <title lang="es">Peppa Pig</title>
@@ -36852,9 +36645,6 @@ El Santo Sacrificio de la Misa desde la Capilla de EWTN, con los cantos gregoria
     <rating system="ES">
       <value>-1</value>
     </rating>
-  </programme>
-  <programme start="20261222130200 -0300" stop="20261222132800 -0300" channel="589">
-    <title>SexArt</title>
   </programme>
   <programme start="20261222130300 +0000" stop="20261222134700 +0000" channel="custom-1058">
     <title lang="es">Guerra de pasteles</title>
@@ -37186,9 +36976,6 @@ Dos ladrones disfrazados de policías se llevan quinientos millones de dólares 
     <episode-num system="original-air-date">2004-04-25 00:00:00</episode-num>
     <previously-shown start="20040425000000" />
   </programme>
-  <programme start="20261222131500 -0300" stop="20261222133000 -0300" channel="trivu-tv.teleclub">
-    <title>Mundo esotérico</title>
-  </programme>
   <programme start="20261222131600 +0000" stop="20261222132100 +0000" channel="custom-1220">
     <title lang="es">Bath Tubbies</title>
     <desc lang="es">Ellie, Frogy y Ducky chapotean en el agua y tienen grandes aventuras mientras juegan en la bañera. Flotan, se distraen con burbujas e inventan nuevos juegos con jabones y botellas de champú para nunca terminar con la diversión.</desc>
@@ -37246,6 +37033,30 @@ Dos ladrones disfrazados de policías se llevan quinientos millones de dólares 
     <rating system="MPAA">
       <value>TVY7</value>
     </rating>
+  </programme>
+  <programme start="20261222131706 -0300" stop="20261222134500 -0300" channel="208dtv.cl">
+    <title>Gingerbread Miracle</title>
+  </programme>
+  <programme start="20261222131706 -0300" stop="20261222132800 -0300" channel="589">
+    <title>SexArt</title>
+  </programme>
+  <programme start="20261222131706 -0300" stop="20261222132400 -0300" channel="590">
+    <title>A ellas les gusta por atrás</title>
+  </programme>
+  <programme start="20261222131706 -0300" stop="20261222133000 -0300" channel="custom-1233">
+    <title>Sakai</title>
+  </programme>
+  <programme start="20261222131706 -0300" stop="20261222134415 -0300" channel="fmh-family.teleclub">
+    <title>Sin información</title>
+  </programme>
+  <programme start="20261222131706 -0300" stop="20261222133932 -0300" channel="fmh-movies.teleclub">
+    <title>Los secretos del poder</title>
+  </programme>
+  <programme start="20261222131706 -0300" stop="20261222160000 -0300" channel="movistar.lch7110">
+    <title>Héctor Felipe en PBO</title>
+  </programme>
+  <programme start="20261222131706 -0300" stop="20261222133000 -0300" channel="trivu-tv.teleclub">
+    <title>Mundo esotérico</title>
   </programme>
   <programme start="20261222131800 +0000" stop="20261222132500 +0000" channel="custom-1243">
     <title>Sheep en la gran ciudad</title>
@@ -37942,6 +37753,9 @@ Observa todos los productos electrodomésticos que dominan el mercado actual y q
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261222134415 -0300" stop="20261222151106 -0300" channel="fmh-family.teleclub">
+    <title>Operacion Artico</title>
+  </programme>
   <programme channel="custom-1089" start="20261222134500 +0000" stop="20261222140000 +0000">
     <title lang="en">PSI Cops!</title>
     <sub-title lang="en">Small Townies</sub-title>
@@ -38021,9 +37835,6 @@ Observa todos los productos electrodomésticos que dominan el mercado actual y q
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222134608 -0300" stop="20261222151950 -0300" channel="fmh-family.teleclub">
-    <title>La Bella y La Bestia Eps 2</title>
   </programme>
   <programme start="20261222134700 +0000" stop="20261222140800 +0000" channel="custom-1058">
     <title lang="es">Las recetas de Daphne</title>
@@ -40978,6 +40789,9 @@ Edgar Muñoz es un cantautor católico mexicano, reconocido por su labor de evan
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261222151221 -0300" stop="20261222164603 -0300" channel="fmh-family.teleclub">
+    <title>La Bella y La Bestia Eps 2</title>
+  </programme>
   <programme start="20261222151400 +0000" stop="20261222160300 +0000" channel="ID.HD.-.INVESTIGATION.DISCOVERY.HD.(Invest.DiscoveryHD).pe">
     <title lang="es">Devoción mortal</title>
     <sub-title lang="es">Atracción Fatal</sub-title>
@@ -41135,9 +40949,6 @@ Edgar Muñoz es un cantautor católico mexicano, reconocido por su labor de evan
     <rating system="MPAA">
       <value>TV14</value>
     </rating>
-  </programme>
-  <programme start="20261222152028 -0300" stop="20261222165835 -0300" channel="fmh-family.teleclub">
-    <title>El Proximo Viernes</title>
   </programme>
   <programme start="20261222152100 +0000" stop="20261222152300 +0000" channel="custom-1220">
     <title lang="es">Las Lollipops</title>
@@ -43681,6 +43492,9 @@ Los milagros de la virgen de Guadalupe se traducen en historias de amor, esperan
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261222164641 -0300" stop="20261222182448 -0300" channel="fmh-family.teleclub">
+    <title>El Proximo Viernes</title>
+  </programme>
   <programme start="20261222164700 -0300" stop="20261222171200 -0300" channel="589">
     <title>Tramas Ardientes</title>
   </programme>
@@ -44587,9 +44401,6 @@ Espacio que aborda las informaciones católicas del mundo, incluye también repo
   </programme>
   <programme start="20261222170000 -0600" stop="20261222170500 -0600" channel="custom-1339">
     <title lang="es">Avance informativo</title>
-  </programme>
-  <programme start="20261222170006 -0300" stop="20261222183144 -0300" channel="fmh-family.teleclub">
-    <title>Gracious Ghost</title>
   </programme>
   <programme start="20261222170300 +0000" stop="20261222172900 +0000" channel="custom-1243">
     <title>Don Gato y su pandilla</title>
@@ -46811,6 +46622,9 @@ Convierte tu hogar en una pista de baile, con las mezclas de los DJs latinoameri
     <country lang="es">EE. UU</country>
     <episode-num system="onscreen">S4 E3</episode-num>
   </programme>
+  <programme start="20261222182619 -0300" stop="20261222195757 -0300" channel="fmh-family.teleclub">
+    <title>Gracious Ghost</title>
+  </programme>
   <programme start="20261222182700 -0600" stop="20261222183800 -0600" channel="330dtv.co">
     <title lang="es">Karters</title>
     <sub-title lang="es">El Unipet de los deseos</sub-title>
@@ -47185,9 +46999,6 @@ El Santo Sacrificio de la Misa desde la Capilla de EWTN, con los cantos gregoria
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261222183252 -0300" stop="20261222200745 -0300" channel="fmh-family.teleclub">
-    <title>Bichos - Una Aventura en Miniatura</title>
-  </programme>
   <programme start="20261222183500 +0000" stop="20261222185500 +0000" channel="215dtv.cl">
     <title lang="es">Spin City</title>
     <desc lang="es">Charlie Sheen interpreta a un teniente de alcalde que lucha para mantener su puesto en el mundo caótico de los políticos de la ciudad.</desc>
@@ -47475,7 +47286,7 @@ El Santo Sacrificio de la Misa desde la Capilla de EWTN, con los cantos gregoria
       <value>TVG</value>
     </rating>
   </programme>
-  <programme start="20261222185141 -0300" stop="20261222205205 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261222185141 -0300" stop="20261222205204 -0300" channel="fmh-movies.teleclub">
     <title>Mad Max Furia en La Carretera</title>
   </programme>
   <programme start="20261222185200 +0000" stop="20261222185800 +0000" channel="custom-1220">
@@ -49506,6 +49317,9 @@ Algunas de las innovaciones más brillantes de la historia, también son las má
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261222195905 -0300" stop="20261222213358 -0300" channel="fmh-family.teleclub">
+    <title>Bichos - Una Aventura en Miniatura</title>
+  </programme>
   <programme start="20261222200000 +0000" stop="20261222202500 +0000" channel="215dtv.cl">
     <title lang="es">The Exes</title>
     <sub-title lang="es">The Holly's Buddies Story</sub-title>
@@ -50236,9 +50050,6 @@ Una oración del Santo Rosario desde el Santuario de Nuestra Señora de Lourdes,
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222200850 -0300" stop="20261222212456 -0300" channel="fmh-family.teleclub">
-    <title>My Sisters Kids Home Alone</title>
   </programme>
   <programme start="20261222200900 +0000" stop="20261222220000 +0000" channel="517dtv.cl">
     <title>Rudo y Cursi</title>
@@ -51327,7 +51138,7 @@ Disfrute de los mejores videos musicales.</desc>
     <title lang="es">¡Agente binky al rescate!</title>
     <sub-title lang="es">La noche antes de Navidad</sub-title>
   </programme>
-  <programme start="20261222205205 -0300" stop="20261222222943 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261222205204 -0300" stop="20261222222943 -0300" channel="fmh-movies.teleclub">
     <title>Malas Enseñanzas</title>
   </programme>
   <programme start="20261222205300 +0000" stop="20261222210500 +0000" channel="custom-1243">
@@ -52584,9 +52395,6 @@ Feri, una estudiante becada, es amenazada por Bastian, un compañero que descubr
     <country lang="es">EE. UU</country>
     <episode-num system="onscreen">S4 E6</episode-num>
   </programme>
-  <programme start="20261222212610 -0300" stop="20261222233831 -0300" channel="fmh-family.teleclub">
-    <title>Corazon de Caballero</title>
-  </programme>
   <programme start="20261222212700 +0000" stop="20261222221700 +0000" channel="HISTORY.CHANNEL.HD.(HistoryHD).pe">
     <desc lang="es">S6 E10 — La búsqueda de Atlantis
 La ciudad perdida más famosa de la historia: Atlantis. Algunos creen que fue un mito, otros que existió y fue destruida miles de años atrás. ¿Existió realmente? De haber sido así, ¿donde estaría ubicada actualmente?</desc>
@@ -52985,6 +52793,9 @@ Mother looks at Luke 7:36-50- where the sinful woman with the perfume jar showed
   </programme>
   <programme start="20261222213500 -0600" stop="20261222220000 -0600" channel="custom-1337">
     <title lang="es">Las consagradas de Bandamax</title>
+  </programme>
+  <programme start="20261222213503 -0300" stop="20261222225109 -0300" channel="fmh-family.teleclub">
+    <title>My Sisters Kids Home Alone</title>
   </programme>
   <programme start="20261222213700 +0000" stop="20261222234600 +0000" channel="202dtv.pe">
     <title lang="es">Little Miss Sunshine</title>
@@ -55203,6 +55014,9 @@ La mejor playlist que puedes escuchar, un poco de todo de tus canciones y artist
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261222225223 -0300" stop="20261223010444 -0300" channel="fmh-family.teleclub">
+    <title>Corazon de Caballero</title>
+  </programme>
   <programme start="20261222225300 +0000" stop="20261222225900 +0000" channel="custom-1220">
     <title lang="es">Billy Bam-Bam</title>
     <desc lang="es">Los entrañables Billy y Bam-Bam siempre encuentran formas divertidas y creativas de jugar con cualquier cosa: hojas, cuencos, calcetines e incluso naranjas. Seguro que Billy y Bam-Bam consiguen hacer reír a todos los bebés del mundo.</desc>
@@ -56934,9 +56748,6 @@ La ideología de género ha dejado de ser solo un movimiento de ideas para conve
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261222233946 -0300" stop="20261223014332 -0300" channel="fmh-family.teleclub">
-    <title>Prometheus </title>
   </programme>
   <programme start="20261222234000 +0000" stop="20261223001000 +0000" channel="2047mvstr.pe">
     <title lang="es">Leer para contarla</title>
@@ -60120,6 +59931,9 @@ Estos casos ponen a prueba cualquier explicación racional. Desde monos que arro
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261223010559 -0300" stop="20261223030945 -0300" channel="fmh-family.teleclub">
+    <title>Prometheus </title>
+  </programme>
   <programme start="20261223010600 +0000" stop="20261223030000 +0000" channel="custom-1214">
     <title lang="es">El Grinch</title>
     <desc lang="es">Basada en el clásico del Dr. Seuss, sobre un villano que programa arruinar la Navidad para los residentes de Whoville.</desc>
@@ -61136,9 +60950,6 @@ Tras la muerte de su abuela, Ángela Herrera, una ingeniera agrícola apasionada
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261223014410 -0300" stop="20261223030834 -0300" channel="fmh-family.teleclub">
-    <title>Jexi</title>
-  </programme>
   <programme start="20261223014500 +0000" stop="20261223020500 +0000" channel="NICK.JR.OTT.(Nick.Jr).pe">
     <title lang="es">Barbapapá: ¡Una gran familia!</title>
     <sub-title lang="es">Bbarbalalalalalalá; Biodesastre</sub-title>
@@ -61191,7 +61002,7 @@ Tras la muerte de su abuela, Ángela Herrera, una ingeniera agrícola apasionada
     <title lang="es">Underdogs United</title>
     <sub-title lang="es">Sportsville sin puntos</sub-title>
   </programme>
-  <programme start="20261223014629 -0300" stop="20261223034224 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261223014629 -0300" stop="20261223034223 -0300" channel="fmh-movies.teleclub">
     <title>Maxima Velocidad</title>
   </programme>
   <programme start="20261223014800 -0600" stop="20261223023600 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
@@ -64342,8 +64153,8 @@ Sin perder de vista la confianza en Dios, Joe Flores nos ayuda a entender la imp
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261223031005 -0300" stop="20261223044533 -0300" channel="fmh-family.teleclub">
-    <title>Sepultado</title>
+  <programme start="20261223031023 -0300" stop="20261223043447 -0300" channel="fmh-family.teleclub">
+    <title>Jexi</title>
   </programme>
   <programme start="20261223031200 +0000" stop="20261223031500 +0000" channel="custom-1220">
     <title lang="es">Cierra tus ojos</title>
@@ -65196,7 +65007,7 @@ Convierte tu hogar en una pista de baile, con las mezclas de los DJs latinoameri
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261223034224 -0300" stop="20261223060733 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261223034223 -0300" stop="20261223060732 -0300" channel="fmh-movies.teleclub">
     <title>Memorias De Una Geisha</title>
   </programme>
   <programme start="20261223034400 +0000" stop="20261223034700 +0000" channel="custom-1220">
@@ -66982,6 +66793,9 @@ Espacio músical para poner de todo, siempre éxitos, pero pueden ser de ayer, h
     <title lang="es">Mini beat power rockers</title>
     <sub-title lang="es">La dulce Candy / Comidas locas / La Gran Niñera Superiora / La casa en el árbol</sub-title>
   </programme>
+  <programme start="20261223043618 -0300" stop="20261223061146 -0300" channel="fmh-family.teleclub">
+    <title>Sepultado</title>
+  </programme>
   <programme start="20261223043700 +0000" stop="20261223062500 +0000" channel="mitv.tnt">
     <title lang="es">Una suegra de cuidado</title>
     <desc lang="es">Charlotte conoce a Kevin, el hombre de sus sueños. Sin embargo, la joven no sabe que su futura suegra, Viola, es un ser diabólico que cree que no hay mujer suficientemente buena para su hijo.</desc>
@@ -67276,9 +67090,6 @@ Espacio músical para poner de todo, siempre éxitos, pero pueden ser de ayer, h
   </programme>
   <programme start="20261223044500 -0300" stop="20261223050000 -0300" channel="trivu-tv.teleclub">
     <title>Cine clásico</title>
-  </programme>
-  <programme start="20261223044641 -0300" stop="20261223054136 -0300" channel="fmh-family.teleclub">
-    <title>Woochi Part 2</title>
   </programme>
   <programme start="20261223044800 +0000" stop="20261223045200 +0000" channel="custom-1220">
     <title lang="es">Cierra tus ojos</title>
@@ -69829,9 +69640,6 @@ Realicemos una plegaria popular a la Virgen María que contempla los misterios d
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261223054241 -0300" stop="20261223070601 -0300" channel="fmh-family.teleclub">
-    <title>Edhel </title>
-  </programme>
   <programme start="20261223054300 +0000" stop="20261223063000 +0000" channel="NAT.GEO.HD.(Nat.Geo.HD).pe">
     <title lang="es">Secreto en los océanos</title>
     <sub-title lang="es">Leyendas de la Atlántida</sub-title>
@@ -70780,7 +70588,7 @@ El Padre Willie nos pregunta: ¿por qué esa noche es buena? Es Nochebuena por q
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261223060733 -0300" stop="20261223073541 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261223060732 -0300" stop="20261223073541 -0300" channel="fmh-movies.teleclub">
     <title>Men in Black 2</title>
   </programme>
   <programme start="20261223060800 +0000" stop="20261223061100 +0000" channel="custom-1220">
@@ -70870,6 +70678,9 @@ El Padre Willie nos pregunta: ¿por qué esa noche es buena? Es Nochebuena por q
     <rating system="MJColombia">
       <value>AGE228</value>
     </rating>
+  </programme>
+  <programme start="20261223061254 -0300" stop="20261223070749 -0300" channel="fmh-family.teleclub">
+    <title>Woochi Part 2</title>
   </programme>
   <programme start="20261223061300 -0600" stop="20261223062700 -0600" channel="330dtv.co">
     <title lang="es">Super Wish</title>
@@ -72747,9 +72558,6 @@ El monstruo de la laguna Loch Ness es uno de los eternos misterios del mundo. Si
       <value>TVG</value>
     </rating>
   </programme>
-  <programme start="20261223070715 -0300" stop="20261223085122 -0300" channel="fmh-family.teleclub">
-    <title>The Chaperone</title>
-  </programme>
   <programme start="20261223070800 +0000" stop="20261223071100 +0000" channel="custom-1220">
     <title lang="es">Cierra tus ojos</title>
     <desc lang="es">Cierra tus ojos, recuéstate y relájate. Es hora de dormir.</desc>
@@ -72757,6 +72565,9 @@ El monstruo de la laguna Loch Ness es uno de los eternos misterios del mundo. Si
     <rating system="MJColombia">
       <value>AGE228</value>
     </rating>
+  </programme>
+  <programme start="20261223070854 -0300" stop="20261223083214 -0300" channel="fmh-family.teleclub">
+    <title>Edhel </title>
   </programme>
   <programme start="20261223071000 +0000" stop="20261223080000 +0000" channel="892mvstr.cl">
     <title>Cruzando mares</title>
@@ -75378,6 +75189,9 @@ Faraones egipcios en el Valle de los Reyes amenazan con atormentar a quienes per
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261223083328 -0300" stop="20261223101735 -0300" channel="fmh-family.teleclub">
+    <title>The Chaperone</title>
+  </programme>
   <programme start="20261223083400 +0000" stop="20261223083900 +0000" channel="custom-1220">
     <title lang="es">Mona &amp; Sketch</title>
     <desc lang="es">Mona es una chica curiosa y aventurera, que siempre va acompañada de un amigo especial llamado Sketch. Él no puede hablar, pero dibuja muy bien.</desc>
@@ -75712,9 +75526,6 @@ Disfrute de los mejores videos musicales.</desc>
     <length units="minutes">85</length>
     <icon src="https://ebyl.tmsimg.com/assets/p19636366_v_v8_aa.jpg" />
     <episode-num system="dd_progid">MV01604901.0000</episode-num>
-  </programme>
-  <programme start="20261223085237 -0300" stop="20261223103111 -0300" channel="fmh-family.teleclub">
-    <title>Cortocircuito</title>
   </programme>
   <programme start="20261223085400 +0000" stop="20261223120000 +0000" channel="cine-canal.teleclub">
     <title lang="es">The Beach</title>
@@ -78634,6 +78445,9 @@ Los mitos nórdicos describen dioses con armas increíbles, tecnología avanzada
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261223101850 -0300" stop="20261223115724 -0300" channel="fmh-family.teleclub">
+    <title>Cortocircuito</title>
+  </programme>
   <programme start="20261223101900 +0000" stop="20261223110000 +0000" channel="DISCOVERY.TURBO.(Disc.Turbo).pe">
     <title lang="es">ADN mecánico recargado</title>
     <sub-title lang="es">El mejor vehículo de aventuras</sub-title>
@@ -79167,9 +78981,6 @@ Observa todos los productos electrodomésticos que dominan el mercado actual y q
     <category lang="es">Básquet</category>
     <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998060105.jpg" />
     <country lang="es">China</country>
-  </programme>
-  <programme start="20261223103149 -0300" stop="20261223120749 -0300" channel="fmh-family.teleclub">
-    <title>Legalmente Rubia</title>
   </programme>
   <programme start="20261223103200 +0000" stop="20261223103900 +0000" channel="custom-1220">
     <title lang="es">Mona &amp; Sketch</title>
@@ -81303,7 +81114,7 @@ Observa todos los productos electrodomésticos que dominan el mercado actual y q
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261223113721 -0300" stop="20261223131231 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261223113721 -0300" stop="20261223131230 -0300" channel="fmh-movies.teleclub">
     <title>Mi Gran Boda Griega</title>
   </programme>
   <programme start="20261223113800 +0000" stop="20261223141400 +0000" channel="217dtv.cl">
@@ -81581,6 +81392,9 @@ Rick viaja en busca de una colección épica de Star Wars que incluye un ítem �
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261223115802 -0300" stop="20261223133402 -0300" channel="fmh-family.teleclub">
+    <title>Legalmente Rubia</title>
   </programme>
   <programme start="20261223115900 +0000" stop="20261223123000 +0000" channel="disney-chanel.teleclub">
     <title lang="es">Kiff</title>
@@ -82415,9 +82229,6 @@ Realicemos una plegaria popular a la Virgen María que contempla los misterios d
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261223120920 -0300" stop="20261223141029 -0300" channel="fmh-family.teleclub">
-    <title>Una guerra de película</title>
   </programme>
   <programme start="20261223121000 +0000" stop="20261223121300 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">Pequeñas historias de Bluey</title>
@@ -84380,7 +84191,7 @@ El Santo Sacrificio de la Misa desde la Capilla de EWTN, con los cantos gregoria
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261223131231 -0300" stop="20261223150024 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261223131230 -0300" stop="20261223150024 -0300" channel="fmh-movies.teleclub">
     <title>Mi Novia Es Una Extraterrestre</title>
   </programme>
   <programme start="20261223131400 +0000" stop="20261223132000 +0000" channel="custom-1220">
@@ -85131,6 +84942,9 @@ Observa todos los productos electrodomésticos que dominan el mercado actual y q
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261223133533 -0300" stop="20261223153642 -0300" channel="fmh-family.teleclub">
+    <title>Una guerra de película</title>
   </programme>
   <programme start="20261223133600 +0000" stop="20261223151500 +0000" channel="503dtv.cl">
     <title lang="es">Las locuras de Robinson Crusoe</title>
@@ -86293,9 +86107,6 @@ Martín no encuentra el sentido de su vida: ha perdido a su esposa e hijo, lo qu
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261223141137 -0300" stop="20261223154426 -0300" channel="fmh-family.teleclub">
-    <title>La Guarderia De Papa</title>
   </programme>
   <programme start="20261223141200 +0000" stop="20261223150100 +0000" channel="ANIMAL.PLANET.HD.(Animal.Planet.HD).pe">
     <title lang="es">Alerta: Osos Intrusos</title>
@@ -88904,6 +88715,9 @@ Secretos papales, leyes reescritas y ciudades enteras desaparecidas debajo del m
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261223153750 -0300" stop="20261223171039 -0300" channel="fmh-family.teleclub">
+    <title>La Guarderia De Papa</title>
+  </programme>
   <programme start="20261223153800 +0000" stop="20261223160000 +0000" channel="custom-1054">
     <title lang="es">Carpas hawaianas</title>
     <sub-title lang="es">Una yurta en el bosque</sub-title>
@@ -89025,9 +88839,6 @@ La mejor playlist que puedes escuchar, un poco de todo de tus canciones y artist
   </programme>
   <programme start="20261223154500 -0300" stop="20261223160000 -0300" channel="trivu-tv.teleclub">
     <title>Trivu music</title>
-  </programme>
-  <programme start="20261223154531 -0300" stop="20261223171701 -0300" channel="fmh-family.teleclub">
-    <title>Ernest Salva La Navidad</title>
   </programme>
   <programme start="20261223154700 +0000" stop="20261223160900 +0000" channel="custom-1212">
     <title lang="es">The Big Bang Theory</title>
@@ -91955,6 +91766,9 @@ Espacio que aborda las informaciones católicas del mundo, incluye también repo
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261223171144 -0300" stop="20261223184314 -0300" channel="fmh-family.teleclub">
+    <title>Ernest Salva La Navidad</title>
+  </programme>
   <programme start="20261223171200 +0000" stop="20261223171500 +0000" channel="custom-1086">
     <title>Aprender a vivir</title>
     <desc>Una pausa para reflexionar sobre las conductas del vivir diario.</desc>
@@ -92069,9 +91883,6 @@ Espacio que aborda las informaciones católicas del mundo, incluye también repo
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261223171815 -0300" stop="20261223194021 -0300" channel="fmh-family.teleclub">
-    <title>El Gran Gatsby </title>
   </programme>
   <programme start="20261223172000 +0000" stop="20261223175000 +0000" channel="2047mvstr.pe">
     <title lang="es">Noticiero científico y cultural iberoamericano</title>
@@ -93017,7 +92828,7 @@ Este documental revela los resultados de la investigación realizada sobre las m
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261223175700 -0300" stop="20261223192317 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261223175700 -0300" stop="20261223192316 -0300" channel="fmh-movies.teleclub">
     <title>Miedo Profundo</title>
   </programme>
   <programme start="20261223175800 +0000" stop="20261223182400 +0000" channel="custom-1243">
@@ -94459,6 +94270,9 @@ El Santo Sacrificio de la Misa desde la Capilla de EWTN, con los cantos gregoria
       <value>AGE227</value>
     </rating>
   </programme>
+  <programme start="20261223184428 -0300" stop="20261223210634 -0300" channel="fmh-family.teleclub">
+    <title>El Gran Gatsby </title>
+  </programme>
   <programme start="20261223184500 +0000" stop="20261223190000 +0000" channel="527">
     <title lang="es">Nihao China</title>
     <desc lang="es">Es la clase de chino de CGTN-Español. Las series 'Aprendamos juntos pinyin', 'Comunícate en chino' y 'Viajando y aprendiendo chino', abordan diferentes niveles de aprendizaje de la nueva lengua de moda en el mundo, brindando así a los televidentes la posibilidad de ampliar su vocabulario, mejorar su gramática y dominar las frases y expresiones más usuales del idioma con más hablantes en el planeta.</desc>
@@ -95682,7 +95496,7 @@ Dedicado a la onda astrológica que está muy de moda, dando datos de los signos
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261223192317 -0300" stop="20261223213549 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261223192316 -0300" stop="20261223213549 -0300" channel="fmh-movies.teleclub">
     <title>Million Dollar Baby</title>
   </programme>
   <programme start="20261223192400 -0600" stop="20261223201200 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
@@ -96373,9 +96187,6 @@ Espacio de oración.</desc>
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261223194136 -0300" stop="20261223213324 -0300" channel="fmh-family.teleclub">
-    <title>La Momia 3 La Tumba del Emperador Dragón</title>
   </programme>
   <programme start="20261223194200 +0000" stop="20261223194500 +0000" channel="custom-1220">
     <title lang="es">Canciones &amp; rimas</title>
@@ -99228,6 +99039,9 @@ La audiencia Papal, comentario catequético semanal que imparte Papa León XIV d
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261223210749 -0300" stop="20261223225937 -0300" channel="fmh-family.teleclub">
+    <title>La Momia 3 La Tumba del Emperador Dragón</title>
+  </programme>
   <programme start="20261223210900 +0000" stop="20261223211400 +0000" channel="custom-1220">
     <title lang="es">La pequeña Lola visita la ciudad</title>
     <desc lang="es">Lola tiene divertidas aventuras en la ciudad mientras descubre patinetas y camiones de bomberos, aprende a cruzar la calle y más. Gracias a sus amigos, explica de forma sencilla el entorno urbano y las actividades que allí se desarrollan.</desc>
@@ -99895,9 +99709,6 @@ Feri, una estudiante becada, es amenazada por Bastian, un compañero que descubr
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261223213401 -0300" stop="20261223231249 -0300" channel="fmh-family.teleclub">
-    <title>El Esmoquin</title>
   </programme>
   <programme start="20261223213500 +0000" stop="20261223214100 +0000" channel="custom-1220">
     <title lang="es">El libro de la selva</title>
@@ -102804,6 +102615,9 @@ La vida de la primera santa mexicana, Santa María de Jesús Sacramentado Venega
   <programme start="20261223230000 -0600" stop="20261223233000 -0600" channel="custom-1339">
     <title lang="es">Patrulla médica</title>
   </programme>
+  <programme start="20261223230014 -0300" stop="20261224003902 -0300" channel="fmh-family.teleclub">
+    <title>El Esmoquin</title>
+  </programme>
   <programme start="20261223230100 +0000" stop="20261223233000 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">Bluey</title>
     <sub-title lang="es">Paquete plano / Reinas / Trenes</sub-title>
@@ -103059,9 +102873,6 @@ La vida de la primera santa mexicana, Santa María de Jesús Sacramentado Venega
     <rating system="MPAA">
       <value>TVY7</value>
     </rating>
-  </programme>
-  <programme start="20261223231420 -0300" stop="20261224005141 -0300" channel="fmh-family.teleclub">
-    <title>Pequeña Princesita</title>
   </programme>
   <programme start="20261223231500 +0000" stop="20261223234000 +0000" channel="207dtv">
     <title lang="es">¿Quién da má$?</title>
@@ -105633,6 +105444,9 @@ La vida de un matrimonio que, a pesar de las múltiples dificultades, especialme
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261224004033 -0300" stop="20261224021754 -0300" channel="fmh-family.teleclub">
+    <title>Pequeña Princesita</title>
+  </programme>
   <programme start="20261224004200 -0300" stop="20261224010600 -0300" channel="589">
     <title>Passion Diaries</title>
   </programme>
@@ -105820,9 +105634,6 @@ La vida de un matrimonio que, a pesar de las múltiples dificultades, especialme
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261224005249 -0300" stop="20261224021126 -0300" channel="fmh-family.teleclub">
-    <title>Rugrats en Paris</title>
   </programme>
   <programme start="20261224005400 +0000" stop="20261224011700 +0000" channel="custom-1054">
     <title lang="es">Primos al rescate: cocinas desastrosas</title>
@@ -108922,9 +108733,6 @@ Sigue a una exitosa empresaria solitaria en su matrimonio, mientras su hija y jo
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261224021231 -0300" stop="20261224034913 -0300" channel="fmh-family.teleclub">
-    <title>Buenos vecinos</title>
-  </programme>
   <programme start="20261224021300 +0000" stop="20261224022700 +0000" channel="food-network.teleclub">
     <title lang="es">Los jóvenes titanes en acción</title>
     <sub-title lang="es">Clásico De Pascuas De Los Jóvenes Titanes En Acción</sub-title>
@@ -108991,6 +108799,9 @@ Sigue a una exitosa empresaria solitaria en su matrimonio, mientras su hija y jo
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261224021902 -0300" stop="20261224033739 -0300" channel="fmh-family.teleclub">
+    <title>Rugrats en Paris</title>
   </programme>
   <programme start="20261224022000 +0000" stop="20261224024500 +0000" channel="215dtv.cl">
     <title lang="es">South Park</title>
@@ -110721,7 +110532,7 @@ Revisamos en qué consisten los principios generales de la ética: El de "La obj
   <programme start="20261224030000 -0600" stop="20261224033000 -0600" channel="custom-1339">
     <title lang="es">Insumisas</title>
   </programme>
-  <programme start="20261224030041 -0300" stop="20261224043641 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261224030041 -0300" stop="20261224043640 -0300" channel="fmh-movies.teleclub">
     <title>Momentum</title>
   </programme>
   <programme start="20261224030100 +0000" stop="20261224031200 +0000" channel="custom-1243">
@@ -111647,6 +111458,9 @@ María es un modelo, camino de perfección, que nos enseña a conocer y amar al 
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261224033844 -0300" stop="20261224051526 -0300" channel="fmh-family.teleclub">
+    <title>Buenos vecinos</title>
+  </programme>
   <programme start="20261224034000 +0000" stop="20261224035000 +0000" channel="2047mvstr.pe">
     <title lang="es">La ciencia nos cambió</title>
     <desc lang="es">Un espacio donde una experta habla de los descubrimientos científicos más importantes en la historia.</desc>
@@ -111970,9 +111784,6 @@ Disfrute de los mejores videos musicales.</desc>
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261224035027 -0300" stop="20261224052909 -0300" channel="fmh-family.teleclub">
-    <title>WALL-E</title>
   </programme>
   <programme start="20261224035200 +0000" stop="20261224044600 +0000" channel="HISTORY.CHANNEL.HD.(HistoryHD).pe">
     <desc lang="es">S8 E46 — Navidad en Las Vegas
@@ -113587,7 +113398,7 @@ Dedicado a la onda astrológica que está muy de moda, dando datos de los signos
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261224043641 -0300" stop="20261224062639 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261224043640 -0300" stop="20261224062639 -0300" channel="fmh-movies.teleclub">
     <title>Muerte Subita</title>
   </programme>
   <programme start="20261224043700 +0000" stop="20261224052000 +0000" channel="custom-1054">
@@ -115641,6 +115452,9 @@ Rut y Noemí se convierten en espejos donde nos hacen reflexionar de qué manera
       <value>AGE228</value>
     </rating>
   </programme>
+  <programme start="20261224051640 -0300" stop="20261224065522 -0300" channel="fmh-family.teleclub">
+    <title>WALL-E</title>
+  </programme>
   <programme start="20261224051800 +0000" stop="20261224053900 +0000" channel="custom-1212">
     <title lang="es">The Big Bang Theory</title>
     <sub-title lang="es">The Anything Can Happen Recurrence</sub-title>
@@ -116337,9 +116151,6 @@ Es una plegaria popular a la Virgen María que contempla los misterios de nuestr
   </programme>
   <programme start="20261224053000 -0600" stop="20261224063000 -0600" channel="custom-1294">
     <title lang="es">Vivir para contarlo</title>
-  </programme>
-  <programme start="20261224053024 -0300" stop="20261224071527 -0300" channel="fmh-family.teleclub">
-    <title>Sube y Baja</title>
   </programme>
   <programme start="20261224053300 +0000" stop="20261224053600 +0000" channel="custom-1220">
     <title lang="es">Kiku en casa</title>
@@ -117814,7 +117625,7 @@ Convierte tu hogar en una pista de baile, con las mezclas de los DJs latinoameri
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261224062639 -0300" stop="20261224073917 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261224062639 -0300" stop="20261224082616 -0300" channel="fmh-movies.teleclub">
     <title>Mujer Bonita</title>
   </programme>
   <programme start="20261224062900 +0000" stop="20261224063200 +0000" channel="custom-1220">
@@ -118630,6 +118441,9 @@ Pablo Escobar condujo el más violento mandato del Cártel de Medellín, quien l
       <value>AGE228</value>
     </rating>
   </programme>
+  <programme start="20261224065637 -0300" stop="20261224084140 -0300" channel="fmh-family.teleclub">
+    <title>Sube y Baja</title>
+  </programme>
   <programme start="20261224065900 +0000" stop="20261224072200 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">Cachorros a la obra</title>
     <sub-title lang="es">Fiesta pirata; El alegre parque de juegos</sub-title>
@@ -119270,7 +119084,13 @@ Este episodio busca analizar la justicia social desde la dignidad humana, el bie
   <programme start="20261224070000 -0300" stop="20261224073000 -0300" channel="208dtv.cl">
     <title>Solovino paga</title>
   </programme>
-  <programme start="20261224070000 -0300" stop="20261224073917 -0300" channel="movistar.lch7110">
+  <programme start="20261224070000 -0300" stop="20261224080000 -0300" channel="custom-1085">
+    <title>Sin información</title>
+  </programme>
+  <programme start="20261224070000 -0300" stop="20261224080000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261224070000 -0300" stop="20261224120000 -0300" channel="movistar.lch7110">
     <title>PBO Matinal</title>
   </programme>
   <programme start="20261224070000 -0300" stop="20261224071500 -0300" channel="trivu-tv.teleclub">
@@ -119581,9 +119401,6 @@ Desde un recuerdo perdido ligado al astronauta más famoso del mundo hasta un re
   <programme start="20261224071500 -0300" stop="20261224073000 -0300" channel="trivu-tv.teleclub">
     <title>RT Reporta</title>
   </programme>
-  <programme start="20261224071605 -0300" stop="20261224073917 -0300" channel="fmh-family.teleclub">
-    <title>Operación Escape </title>
-  </programme>
   <programme start="20261224071800 +0000" stop="20261224080200 +0000" channel="NAT.GEO.HD.(Nat.Geo.HD).pe">
     <title lang="es">Alerta Aeropuerto: Madrid</title>
     <sub-title lang="es">Peso pesado</sub-title>
@@ -119848,7 +119665,7 @@ Espacio músical para poner de todo, siempre éxitos, pero pueden ser de ayer, h
     <icon src="https://ebyl.tmsimg.com/assets/p19858748_v_v12_aa.jpg" />
     <episode-num system="dd_progid">MV01632232.0000</episode-num>
   </programme>
-  <programme start="20261224072700 -0300" stop="20261224073917 -0300" channel="590">
+  <programme start="20261224072700 -0300" stop="20261224085800 -0300" channel="590">
     <title>Terapia de n...: Un sueño mojado</title>
   </programme>
   <programme start="20261224072900 +0000" stop="20261224073200 +0000" channel="custom-1220">
@@ -120215,16 +120032,16 @@ María es modelo de cristiandad y ella nos enseña a amar a Jesús. Oramos para 
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261224073000 -0300" stop="20261224073917 -0300" channel="208dtv.cl">
+  <programme start="20261224073000 -0300" stop="20261224080000 -0300" channel="208dtv.cl">
     <title>Los caminos de la vida</title>
   </programme>
-  <programme start="20261224073000 -0300" stop="20261224073917 -0300" channel="589">
+  <programme start="20261224073000 -0300" stop="20261224075500 -0300" channel="589">
     <title>Seduction Weapons</title>
   </programme>
-  <programme start="20261224073000 -0300" stop="20261224073917 -0300" channel="custom-1233">
+  <programme start="20261224073000 -0300" stop="20261224093000 -0300" channel="custom-1233">
     <title>Lake Placid</title>
   </programme>
-  <programme start="20261224073000 -0300" stop="20261224073917 -0300" channel="trivu-tv.teleclub">
+  <programme start="20261224073000 -0300" stop="20261224074500 -0300" channel="trivu-tv.teleclub">
     <title>RT Reporta</title>
   </programme>
   <programme start="20261224073000 -0600" stop="20261224080000 -0600" channel="custom-1042">
@@ -120474,6 +120291,9 @@ Tras la muerte de su abuela, Ángela Herrera, una ingeniera agrícola apasionada
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224074500 -0300" stop="20261224080000 -0300" channel="trivu-tv.teleclub">
+    <title>RT Reporta</title>
+  </programme>
   <programme start="20261224074500 -0600" stop="20261224080000 -0600" channel="custom-1339">
     <title lang="es">Don Quijote de la Láctea</title>
   </programme>
@@ -120628,6 +120448,9 @@ Los cohetes transformaron la guerra y la exploración. El presentador, Dolph Lun
     <rating system="MJColombia">
       <value>AGE228</value>
     </rating>
+  </programme>
+  <programme start="20261224075500 -0300" stop="20261224081900 -0300" channel="589">
+    <title>Seduction Weapons</title>
   </programme>
   <programme start="20261224075600 +0000" stop="20261224083000 +0000" channel="disney-chanel.teleclub">
     <title lang="es">Enredados otra vez: la serie</title>
@@ -121121,6 +120944,18 @@ EWTN News sale de sus estudios para llevar a los espectadores a un recorrido fes
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261224080000 -0300" stop="20261224083000 -0300" channel="208dtv.cl">
+    <title>Perky's Visit</title>
+  </programme>
+  <programme start="20261224080000 -0300" stop="20261224090000 -0300" channel="custom-1085">
+    <title>Sin información</title>
+  </programme>
+  <programme start="20261224080000 -0300" stop="20261224090000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261224080000 -0300" stop="20261224081500 -0300" channel="trivu-tv.teleclub">
+    <title>Hey Bear</title>
+  </programme>
   <programme start="20261224080000 -0600" stop="20261224090000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Occidente</title>
   </programme>
@@ -121435,6 +121270,9 @@ Un programa que presenta los temas musicales más destadacados y que son tendenc
     <episode-num system="original-air-date">2018-05-28 00:00:00</episode-num>
     <previously-shown start="20180528000000" />
   </programme>
+  <programme start="20261224081500 -0300" stop="20261224083000 -0300" channel="trivu-tv.teleclub">
+    <title>Hey Bear</title>
+  </programme>
   <programme start="20261224081500 -0600" stop="20261224102000 -0600" channel="custom-1231">
     <title lang="es">Tiburón</title>
   </programme>
@@ -121483,6 +121321,9 @@ Un programa que presenta los temas musicales más destadacados y que son tendenc
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261224081900 -0300" stop="20261224084500 -0300" channel="589">
+    <title>Seduction Weapons</title>
   </programme>
   <programme start="20261224082000 +0000" stop="20261224090600 +0000" channel="DISCOVERY.TURBO.(Disc.Turbo).pe">
     <title lang="es">El dúo mecánico: Especiales</title>
@@ -121587,6 +121428,9 @@ Un programa que presenta los temas musicales más destadacados y que son tendenc
   </programme>
   <programme start="20261224082500 -0600" stop="20261224095000 -0600" channel="custom-1337">
     <title lang="es">Las imperdibles BDX</title>
+  </programme>
+  <programme start="20261224082616 -0300" stop="20261224100330 -0300" channel="fmh-movies.teleclub">
+    <title>Ni idea</title>
   </programme>
   <programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="2047mvstr.pe">
     <title lang="es">Comunicación 3.°</title>
@@ -121952,6 +121796,12 @@ Goce de las notas de ésta temporada con este programa de Navidad que nos trae e
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261224083000 -0300" stop="20261224085500 -0300" channel="208dtv.cl">
+    <title>Solovino paga</title>
+  </programme>
+  <programme start="20261224083000 -0300" stop="20261224084500 -0300" channel="trivu-tv.teleclub">
+    <title>Hey Bear</title>
+  </programme>
   <programme start="20261224083000 -0600" stop="20261224090000 -0600" channel="custom-1074">
     <title lang="es">Guía Agropecuaria</title>
   </programme>
@@ -122139,6 +121989,9 @@ La leyenda del zafiro púrpura de Delhi dice que castiga a todo aquel que lo pos
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224084218 -0300" stop="20261224101128 -0300" channel="fmh-family.teleclub">
+    <title>Operación Escape </title>
+  </programme>
   <programme start="20261224084300 +0000" stop="20261224090700 +0000" channel="custom-1212">
     <title lang="es">Two and a Half Men</title>
     <sub-title lang="es">Yes, Monsignor</sub-title>
@@ -122217,6 +122070,12 @@ La lista de popularidad con los éxitos del momento de Telehit Urbano.</desc>
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261224084500 -0300" stop="20261224090800 -0300" channel="589">
+    <title>Sexo El Tutorial</title>
+  </programme>
+  <programme start="20261224084500 -0300" stop="20261224090000 -0300" channel="trivu-tv.teleclub">
+    <title>Hey Bear</title>
   </programme>
   <programme start="20261224084600 +0000" stop="20261224093100 +0000" channel="NAT.GEO.HD.(Nat.Geo.HD).pe">
     <title lang="es">Traficantes</title>
@@ -122424,6 +122283,9 @@ La lista de popularidad con los éxitos del momento de Telehit Urbano.</desc>
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224085500 -0300" stop="20261224092000 -0300" channel="208dtv.cl">
+    <title>Reina de la prepa</title>
+  </programme>
   <programme start="20261224085600 +0000" stop="20261224105000 +0000" channel="custom-1008">
     <title lang="es">Ruta sin salida</title>
     <desc lang="es">Una mujer y su pequeña hija quedan atrapadas en el fuego cruzado, cuando el whisky, las armas y el deseo de venganza se cruzan violentamente en sus vidas en la agitada ciudad de Misisipi.</desc>
@@ -122432,6 +122294,9 @@ La lista de popularidad con los éxitos del momento de Telehit Urbano.</desc>
     <rating system="MJColombia">
       <value>+18</value>
     </rating>
+  </programme>
+  <programme start="20261224085800 -0300" stop="20261224102800 -0300" channel="590">
+    <title>Bellezas menudas y estrechas c... en el asiento trasero</title>
   </programme>
   <programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="2047mvstr.pe">
     <title lang="es">Historia, geografía y economía 3.°</title>
@@ -122960,6 +122825,15 @@ Diversos intérpretes ofrecen un concierto de Navidad desde San Juan de Puerto R
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261224090000 -0300" stop="20261224100000 -0300" channel="custom-1085">
+    <title>Sin información</title>
+  </programme>
+  <programme start="20261224090000 -0300" stop="20261224100000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261224090000 -0300" stop="20261224091500 -0300" channel="trivu-tv.teleclub">
+    <title>Altavoz</title>
+  </programme>
   <programme start="20261224090000 -0600" stop="20261224094800 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
     <title lang="es">Códigos y Conspiraciones</title>
     <sub-title lang="es">Las Vegas</sub-title>
@@ -123082,6 +122956,9 @@ Diversos intérpretes ofrecen un concierto de Navidad desde San Juan de Puerto R
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224090800 -0300" stop="20261224093500 -0300" channel="589">
+    <title>News Uncovered</title>
+  </programme>
   <programme start="20261224091000 +0000" stop="20261224100500 +0000" channel="865mvstr.cl">
     <title lang="es">En lo profundo de Norteamérica</title>
     <sub-title lang="es">Costas estacionales</sub-title>
@@ -123164,6 +123041,9 @@ Diversos intérpretes ofrecen un concierto de Navidad desde San Juan de Puerto R
     <episode-num system="original-air-date">2010-11-22 00:00:00</episode-num>
     <previously-shown start="20101122000000" />
   </programme>
+  <programme start="20261224091500 -0300" stop="20261224093000 -0300" channel="trivu-tv.teleclub">
+    <title>Altavoz</title>
+  </programme>
   <programme start="20261224091800 +0000" stop="20261224092300 +0000" channel="custom-1220">
     <title lang="es">Mira lo que encontré</title>
     <desc lang="es">La imaginación de un niño puede transformar elementos cotidianos en algo más grande que la vida misma.</desc>
@@ -123243,6 +123123,9 @@ Relatos enviados por el público y seleccionados por Silvia Pinal, para ser dram
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261224092000 -0300" stop="20261224105500 -0300" channel="208dtv.cl">
+    <title>Corona navideña</title>
   </programme>
   <programme start="20261224092100 +0000" stop="20261224101200 +0000" channel="732dtv.cl">
     <title lang="es">Extracted</title>
@@ -123641,6 +123524,12 @@ Relatos enviados por el público y seleccionados por Silvia Pinal, para ser dram
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261224093000 -0300" stop="20261224103000 -0300" channel="custom-1233">
+    <title>Especial: Juan Sebastián Molano</title>
+  </programme>
+  <programme start="20261224093000 -0300" stop="20261224094500 -0300" channel="trivu-tv.teleclub">
+    <title>Altavoz</title>
+  </programme>
   <programme start="20261224093000 -0600" stop="20261224100000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">100% Fitness</title>
   </programme>
@@ -123697,6 +123586,9 @@ Vive el detrás de escena de las mejores películas de acción. Desde tiroteos d
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261224093500 -0300" stop="20261224095700 -0300" channel="589">
+    <title>A Guide to Her Pleasure</title>
   </programme>
   <programme start="20261224093600 +0000" stop="20261224094100 +0000" channel="custom-1220">
     <title lang="es">LaLe Ki LoLu</title>
@@ -123879,6 +123771,9 @@ A punto de consumarse su vida, en el año 2071, un sacerdote comienza a recordar
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224094500 -0300" stop="20261224100000 -0300" channel="trivu-tv.teleclub">
+    <title>Altavoz</title>
+  </programme>
   <programme start="20261224094600 +0000" stop="20261224095300 +0000" channel="custom-1220">
     <title lang="es">Billy Bam-Bam</title>
     <desc lang="es">Los entrañables Billy y Bam-Bam siempre encuentran formas divertidas y creativas de jugar con cualquier cosa: hojas, cuencos, calcetines e incluso naranjas. Seguro que Billy y Bam-Bam consiguen hacer reír a todos los bebés del mundo.</desc>
@@ -124010,6 +123905,9 @@ A punto de consumarse su vida, en el año 2071, un sacerdote comienza a recordar
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261224095700 -0300" stop="20261224112700 -0300" channel="589">
+    <title>Double Team Me Extra Hard!</title>
   </programme>
   <programme start="20261224100000 +0000" stop="20261224110200 +0000" channel="217dtv.cl">
     <title lang="es">The Amazing Race</title>
@@ -124628,6 +124526,15 @@ Producción que ofrece respuestas concretas a interrogantes sobre la fe católic
     <desc lang="es">Programación oficial publicada en visionsurtv.pe/programacion/ Horario de Perú (America/Lima). La programación puede cambiar sin previo aviso.</desc>
     <category lang="es">Magazine</category>
   </programme>
+  <programme start="20261224100000 -0300" stop="20261224110000 -0300" channel="custom-1085">
+    <title>Sin información</title>
+  </programme>
+  <programme start="20261224100000 -0300" stop="20261224110000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261224100000 -0300" stop="20261224101500 -0300" channel="trivu-tv.teleclub">
+    <title>Altavoz</title>
+  </programme>
   <programme start="20261224100000 -0600" stop="20261224110000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Estelar</title>
   </programme>
@@ -124724,6 +124631,9 @@ Producción que ofrece respuestas concretas a interrogantes sobre la fe católic
     <rating system="ES">
       <value>-1</value>
     </rating>
+  </programme>
+  <programme start="20261224100330 -0300" stop="20261224120043 -0300" channel="fmh-movies.teleclub">
+    <title>Nikita</title>
   </programme>
   <programme start="20261224100400 +0000" stop="20261224104900 +0000" channel="custom-1054">
     <title lang="es">Nuestro hogar frente al lago: renovación</title>
@@ -124948,6 +124858,9 @@ Producción que ofrece respuestas concretas a interrogantes sobre la fe católic
       <value>TVY7</value>
     </rating>
   </programme>
+  <programme start="20261224101259 -0300" stop="20261224120104 -0300" channel="fmh-family.teleclub">
+    <title>Doraemon Y La Revolucion De Los Robots</title>
+  </programme>
   <programme start="20261224101300 +0000" stop="20261224101900 +0000" channel="custom-1220">
     <title lang="es">La bici de Mike</title>
     <desc lang="es">Mikey es el dueño de una tienda de bicicletas local donde repara las bicis de sus amigos. Siempre sabe qué hacer, aunque a veces necesite un par de intentos para lograrlo, y en el proceso se le ocurren ideas únicas y divertidas.</desc>
@@ -125060,6 +124973,9 @@ Producción que ofrece respuestas concretas a interrogantes sobre la fe católic
     <video>
       <quality>HDTV</quality>
     </video>
+  </programme>
+  <programme start="20261224101500 -0300" stop="20261224103000 -0300" channel="trivu-tv.teleclub">
+    <title>Altavoz</title>
   </programme>
   <programme start="20261224101500 -0600" stop="20261224114000 -0600" channel="custom-1337">
     <title lang="es">Banda y Max</title>
@@ -125273,6 +125189,9 @@ Una avalancha de cómics y superhéroes llega a la tienda, como una figura de Su
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261224102800 -0300" stop="20261224115800 -0300" channel="590">
+    <title>Sleazy Girlfriends Just Want to Play With Dong</title>
   </programme>
   <programme start="20261224102900 +0000" stop="20261224103000 +0000" channel="custom-1220">
     <title lang="es">Canciones &amp; rimas</title>
@@ -125683,6 +125602,12 @@ Observa todos los productos electrodomésticos que dominan el mercado actual y q
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224103000 -0300" stop="20261224123000 -0300" channel="custom-1233">
+    <title>Final: Eczacibasi Peron vs. VakifBank</title>
+  </programme>
+  <programme start="20261224103000 -0300" stop="20261224104500 -0300" channel="trivu-tv.teleclub">
+    <title>Altavoz</title>
+  </programme>
   <programme start="20261224103000 -0600" stop="20261224110000 -0600" channel="custom-1074">
     <title lang="es">Agro Latina</title>
   </programme>
@@ -125882,6 +125807,9 @@ La mejor playlist que puedes escuchar, un poco de todo de tus canciones y artist
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224104500 -0300" stop="20261224110000 -0300" channel="trivu-tv.teleclub">
+    <title>Altavoz</title>
+  </programme>
   <programme start="20261224104500 -0600" stop="20261224110000 -0600" channel="custom-1339">
     <title lang="es">Asquerosamente rico</title>
   </programme>
@@ -125981,6 +125909,9 @@ La mejor playlist que puedes escuchar, un poco de todo de tus canciones y artist
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261224105500 -0300" stop="20261224123000 -0300" channel="208dtv.cl">
+    <title>Iluminas mi Navidad</title>
   </programme>
   <programme start="20261224105600 +0000" stop="20261224125100 +0000" channel="custom-1226">
     <title lang="es">Noche sin paz</title>
@@ -126756,6 +126687,15 @@ Descubre la realidad de la Iglesia Católica en este segmento especial, donde re
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224110000 -0300" stop="20261224120000 -0300" channel="custom-1085">
+    <title>Sin información</title>
+  </programme>
+  <programme start="20261224110000 -0300" stop="20261224120000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261224110000 -0300" stop="20261224111500 -0300" channel="trivu-tv.teleclub">
+    <title>La interna</title>
+  </programme>
   <programme start="20261224110000 -0600" stop="20261224120000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Occidente</title>
   </programme>
@@ -127022,6 +126962,9 @@ Los milagros de la virgen de Guadalupe se traducen en historias de amor, esperan
       <value>+18</value>
     </rating>
   </programme>
+  <programme start="20261224111500 -0300" stop="20261224113000 -0300" channel="trivu-tv.teleclub">
+    <title>La interna</title>
+  </programme>
   <programme start="20261224111600 +0000" stop="20261224112100 +0000" channel="custom-1220">
     <title lang="es">La bici de Mike</title>
     <desc lang="es">Mikey es el dueño de una tienda de bicicletas local donde repara las bicis de sus amigos. Siempre sabe qué hacer, aunque a veces necesite un par de intentos para lograrlo, y en el proceso se le ocurren ideas únicas y divertidas.</desc>
@@ -127187,6 +127130,9 @@ Los milagros de la virgen de Guadalupe se traducen en historias de amor, esperan
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261224112700 -0300" stop="20261224125700 -0300" channel="589">
+    <title>Sorority Latina Amateurs</title>
   </programme>
   <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="2047mvstr.pe">
     <title lang="es">Prefijo-e</title>
@@ -127525,6 +127471,9 @@ Este episodio busca analizar la justicia social desde la dignidad humana, el bie
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261224113000 -0300" stop="20261224114500 -0300" channel="trivu-tv.teleclub">
+    <title>La interna</title>
+  </programme>
   <programme start="20261224113000 -0600" stop="20261224120000 -0600" channel="custom-1074">
     <title lang="es">Tierra fertil</title>
   </programme>
@@ -127729,6 +127678,9 @@ Este episodio busca analizar la justicia social desde la dignidad humana, el bie
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224114500 -0300" stop="20261224120000 -0300" channel="trivu-tv.teleclub">
+    <title>La interna</title>
+  </programme>
   <programme start="20261224114600 +0000" stop="20261224123200 +0000" channel="DISCOVERY.TURBO.(Disc.Turbo).pe">
     <title lang="es">Mexicánicos</title>
     <desc lang="es">Día a día en un taller de Guadalajara en donde todos usan su talento para crear vehículos con formas imposibles. Martín Vaca es un soñador que materializa cada una de sus locas invenciones y las de sus clientes.</desc>
@@ -127889,6 +127841,9 @@ Rick y Chum viajan de costa a costa, a través de Estados Unidos, para conseguir
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261224115800 -0300" stop="20261224131706 -0300" channel="590">
+    <title>Atraído por sus increíbles pechos</title>
   </programme>
   <programme start="20261224120000 +0000" stop="20261224124200 +0000" channel="202dtv.pe">
     <title lang="es">Castle</title>
@@ -128562,6 +128517,18 @@ Es una plegaria popular a la Virgen María que contempla los misterios de nuestr
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261224120000 -0300" stop="20261224130000 -0300" channel="custom-1085">
+    <title>Sin información</title>
+  </programme>
+  <programme start="20261224120000 -0300" stop="20261224130000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261224120000 -0300" stop="20261224131706 -0300" channel="movistar.lch7110">
+    <title>Héctor Felipe en PBO</title>
+  </programme>
+  <programme start="20261224120000 -0300" stop="20261224121500 -0300" channel="trivu-tv.teleclub">
+    <title>La interna</title>
+  </programme>
   <programme start="20261224120000 -0600" stop="20261224130000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">El Confesionario</title>
   </programme>
@@ -128587,6 +128554,9 @@ Es una plegaria popular a la Virgen María que contempla los misterios de nuestr
   </programme>
   <programme start="20261224120000 -0600" stop="20261224120500 -0600" channel="custom-1339">
     <title lang="es">Avance Informativo</title>
+  </programme>
+  <programme start="20261224120043 -0300" stop="20261224131706 -0300" channel="fmh-movies.teleclub">
+    <title>No respires</title>
   </programme>
   <programme start="20261224120100 +0000" stop="20261224134300 +0000" channel="517dtv.cl">
     <title>Atrapen al gringo</title>
@@ -128659,6 +128629,9 @@ Es una plegaria popular a la Virgen María que contempla los misterios de nuestr
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261224120212 -0300" stop="20261224131706 -0300" channel="fmh-family.teleclub">
+    <title>Tienes Un E-Mail </title>
   </programme>
   <programme start="20261224120400 +0000" stop="20261224120800 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">CoComelon Playdates with Sanrio Friends</title>
@@ -128900,6 +128873,9 @@ Es una plegaria popular a la Virgen María que contempla los misterios de nuestr
     <episode-num system="xmltv_ns">2025.1223.</episode-num>
     <episode-num system="original-air-date">2014-09-12 00:00:00</episode-num>
     <previously-shown start="20140912000000" />
+  </programme>
+  <programme start="20261224121500 -0300" stop="20261224123000 -0300" channel="trivu-tv.teleclub">
+    <title>La interna</title>
   </programme>
   <programme start="20261224121700 +0000" stop="20261224123900 +0000" channel="custom-1054">
     <title lang="es">Nuestro hogar en la montaña</title>
@@ -129370,6 +129346,15 @@ El Padre Luís Eduardo Rodríguez Rodríguez, nos lleva por un viaje alrededor d
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261224123000 -0300" stop="20261224131706 -0300" channel="208dtv.cl">
+    <title>La princesa Cisne: Navidad</title>
+  </programme>
+  <programme start="20261224123000 -0300" stop="20261224131706 -0300" channel="custom-1233">
+    <title>Lo mejor de Dsports Fight: Anuario</title>
+  </programme>
+  <programme start="20261224123000 -0300" stop="20261224124500 -0300" channel="trivu-tv.teleclub">
+    <title>La interna</title>
+  </programme>
   <programme start="20261224123000 -0600" stop="20261224130000 -0600" channel="custom-1074">
     <title lang="es">Agrotendencia</title>
   </programme>
@@ -129605,6 +129590,9 @@ Rick se encuentra ante la oportunidad de quedarse con una hoja de propaganda ori
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261224124500 -0300" stop="20261224130000 -0300" channel="trivu-tv.teleclub">
+    <title>La interna</title>
   </programme>
   <programme start="20261224124500 -0600" stop="20261224134500 -0600" channel="custom-1254">
     <title lang="es">Carmen Gloria Fuerte y claro</title>
@@ -129849,6 +129837,9 @@ Espacio de oración.</desc>
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261224125700 -0300" stop="20261224131706 -0300" channel="589">
+    <title>Sexo El Tutorial</title>
   </programme>
   <programme start="20261224125900 +0000" stop="20261224143300 +0000" channel="custom-1230">
     <title lang="es">Sisu: Camino a la Venganza</title>
@@ -130414,6 +130405,9 @@ El Santo Sacrificio de la Misa desde la Capilla de EWTN, con los cantos gregoria
     <desc lang="es">Programación oficial publicada en visionsurtv.pe/programacion/ Horario de Perú (America/Lima). La programación puede cambiar sin previo aviso.</desc>
     <category lang="es">Política</category>
   </programme>
+  <programme start="20261224130000 -0300" stop="20261224131500 -0300" channel="trivu-tv.teleclub">
+    <title>Mundo esotérico</title>
+  </programme>
   <programme start="20261224130000 -0600" stop="20261224134800 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
     <title lang="es">Planeta Energia</title>
     <episode-num system="onscreen">S1 E11</episode-num>
@@ -130772,6 +130766,9 @@ El Santo Sacrificio de la Misa desde la Capilla de EWTN, con los cantos gregoria
     <episode-num system="xmltv_ns">2025.1223.</episode-num>
     <episode-num system="original-air-date">2017-08-19 00:00:00</episode-num>
     <previously-shown start="20170819000000" />
+  </programme>
+  <programme start="20261224131500 -0300" stop="20261224131706 -0300" channel="trivu-tv.teleclub">
+    <title>Mundo esotérico</title>
   </programme>
   <programme start="20261224131700 +0000" stop="20261224132300 +0000" channel="custom-1220">
     <title lang="es">Billy Bam-Bam</title>
