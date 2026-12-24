@@ -1,9 +1,9 @@
 {
   "channels": 322,
-  "programmes": 19466,
+  "programmes": 19353,
   "channels_with_programmes": 322,
-  "real_epg_channels": 155,
-  "generic_epg_channels": 167,
+  "real_epg_channels": 154,
+  "generic_epg_channels": 168,
   "missing_epg_channels": 0,
   "generic_channel_ids": [
     "Juntos-tv.teleclub",
@@ -124,6 +124,7 @@
     "movistar.lch6518",
     "movistar.lch6519",
     "movistar.lch7202",
+    "nacional-tv.teleclub",
     "nativa-tv.teleclub",
     "nzk-tv.teleclub",
     "onda-tv.teleclub",
@@ -498,6 +499,10 @@
     {
       "id": "regional-telesur-camana.teleclub",
       "name": "Monterrico tv"
+    },
+    {
+      "id": "nacional-tv.teleclub",
+      "name": "Nacional tv"
     },
     {
       "id": "movistar.lch6519",
