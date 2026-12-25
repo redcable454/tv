@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv source-info-name="EPGShare01 PE1 + GatoTV fallback" source-info-url="https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz" generator-info-name="TeleclubTV Auto EPG" generated-at="2026-12-25T16:20:24.624125+00:00" radio-la-zona-updated-at="2026-12-25T16:20:24.875067+00:00" secondary-source-info-url="https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz https://cdn.epg.guru/7dayiptv/Peru.xml https://iptv-epg.org/files/epg-pe.xml https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz https://epg.programadorx.cl/mdiaz/gratis.xml">
+<tv source-info-name="EPGShare01 PE1 + GatoTV fallback" source-info-url="https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz" generator-info-name="TeleclubTV Auto EPG" generated-at="2026-12-25T21:27:54.595355+00:00" radio-la-zona-updated-at="2026-12-25T21:27:54.900794+00:00" secondary-source-info-url="https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz https://cdn.epg.guru/7dayiptv/Peru.xml https://iptv-epg.org/files/epg-pe.xml https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz https://epg.programadorx.cl/mdiaz/gratis.xml">
   <channel id="latina.teleclub">
     <display-name lang="es">2 CABLE | LATINA HD</display-name>
     <icon src="https://i.imgur.com/nNgUzVM_d.png" />
@@ -3653,9 +3653,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261224190000 +0000" stop="20261224230000 +0000" channel="760dtv.cl">
-    <title>Despierta América</title>
-  </programme>
   <programme start="20261224190000 +0000" stop="20261224194900 +0000" channel="ANIMAL.PLANET.HD.(Animal.Planet.HD).pe">
     <title lang="es">Los Irwin</title>
     <sub-title lang="es">Las tortugas luchan</sub-title>
@@ -4550,12 +4547,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261224201100 +0000" stop="20261224221000 +0000" channel="custom-1231">
-    <title>Los Goonies</title>
-    <desc>Mikey, un chico de 13 años, y su pandilla de amigos buscan un tesoro del siglo XVII siguiendo el mapa de un pirata. Si no logran encontrar el botín, sus familias perderán sus casas, pero, para su desgracia, una familia de criminales los persigue.</desc>
-    <category>movie</category>
-    <icon src="https://iptv-epg.org/images/N0NYsfaZW-IqB6I1riaTk7JJTYAOsujF9lqI3rIzJT_Sv2z1c-fy3PsbmhvNftkZVwchngLVDObSBiqn1-mN7HaG_yEFZS5WVuCMsgJSRVlOGGY" />
-  </programme>
   <programme start="20261224201200 -0600" stop="20261224210000 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
     <title lang="es">Códigos y Conspiraciones</title>
     <sub-title lang="es">Las Vegas</sub-title>
@@ -5054,12 +5045,6 @@
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261225010000 +0000" channel="custom-1228">
-    <title>Canal no disponible</title>
-    <desc>Este canal ya no está disponible.</desc>
-    <category>Entertainment</category>
-    <icon src="https://iptv-epg.org/images/SWM7V3PvORVUQoS9q7aJsMZ4j-Aj27vFElX0W3C4EWgV2cM_zA049gzScMtpkehn4IgGoWNhZtoimehwukeMXhW-7XJSiaER8j3I8ncUjoTgsvQSLDPo" />
-  </programme>
   <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="custom-1277">
     <title lang="es">Regreso a la Guaca</title>
     <desc lang="es">140 soldados colombianos encuentran una fortuna ilegal que pertenece a la guerrilla, la cual deciden quedarse para ellos. Basada en hechos reales.</desc>
@@ -5067,22 +5052,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="movistar.lch6309">
-    <title>El hombre nuclear</title>
-    <desc>Un astronauta ha sido salvado por la medicina cibernética. Ahora cuenta con increíbles poderes para ayudar al gobierno.</desc>
-    <category>Adventure</category>
-    <category>Action</category>
-    <category>Crime drama</category>
-    <category>Mystery</category>
-    <category>Science fiction</category>
-    <icon src="https://iptv-epg.org/images/_Fsjo487UGYv1FyWC0F0VUHnWpvt4Gk8_TtMqnobXgNB_nksvpu9pPawxulBlJxQbFXQYYAFVV1KKDJuLvazpvlcI5i9RQ-YwZsGcCghJz95Bvxr" />
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="movistar.lch6311">
-    <title>Contra el tráfico</title>
-    <desc>Una gran manera de escapar momentáneamente a la realidad del tráfico.</desc>
-    <category>Entertainment</category>
-    <icon src="https://iptv-epg.org/images/GyGG73LFJouOUmNLUC2pz0RQuETDhU4cZlwAJZvMr-A86lKKhGm_I1-wecaGXk1pD1nI2Iop2WNtmFgw764jcUBS0a5LUis2OSgZT0UgfY1IO7JjeAA" />
   </programme>
   <programme start="20261224210000 -0600" stop="20261224214800 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
     <title lang="es">Mitos del Universo</title>
@@ -5158,14 +5127,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261224210500 +0000" stop="20261224215500 +0000" channel="custom-1247">
-    <title>Dispatches From Elsewhere</title>
-    <desc>Cuatro personas comunes sienten que hay algo faltante en sus vidas. Sin embargo, se encuentran con un misterio que devela un mundo de posibilidades y magia.</desc>
-    <category>Drama</category>
-    <category>Anthology</category>
-    <category>Mystery</category>
-    <icon src="https://iptv-epg.org/images/2zW_E6PT9bSRCIWqyxfNYkLcbdvj0nAZxbVNnhg5o_gEskGqc1kEDEcm1xzqRSBIaZUxo_KKzT9IK9-Xetj8i4bYFR2rvg1vd9OXODuBgkBh6ROA6ldp" />
   </programme>
   <programme start="20261224210600 +0000" stop="20261224215100 +0000" channel="custom-1054">
     <title lang="es">Nuestro hogar frente al lago: renovación</title>
@@ -5259,13 +5220,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261224211500 +0000" stop="20261224214200 +0000" channel="custom-1089">
-    <title>Blue Lock</title>
-    <desc>La Asociación de Fútbol de Japón pone en marcha el proyecto "Blue Lock" con el objetivo de formar a delanteros de élite. Así, los 300 estudiantes de bachillerato convocados se esfuerzan al máximo, aspirando a convertirse en el mejor delantero.</desc>
-    <category>Anime</category>
-    <category>Drama</category>
-    <icon src="https://iptv-epg.org/images/-SCb3rpq84z0hWsxPmBEGJXRzwzO-i86sfLaopD08KMvMA2KrmB_KZ3-J7NKVW1Ceh4tdTKwcYcqQO584R_hP-HSlmTUpZUNtUZexgBTsXaoLIRsAvs" />
   </programme>
   <programme start="20261224211500 +0000" stop="20261224214000 +0000" channel="movistar.lch2358">
     <title lang="es">Una casa de locos</title>
@@ -5364,13 +5318,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261224213000 +0000" stop="20261224222000 +0000" channel="custom-1009">
-    <title>Blue Bloods</title>
-    <desc>Erin y Anthony tratan de impedir la deportación de una destacada activista comunitaria, Coryna Garza, que no posee la nacionalidad estadounidense. Además, Frank debe decidir si el Departamento de Policía de Nueva York participará en una redada.</desc>
-    <category>Crime drama</category>
-    <category>Action</category>
-    <icon src="https://iptv-epg.org/images/_tzBbBzRQY5611HMqV1LQN93xZzS44TQ371k_nekIC7Bl00iRrlFPBNFtJr8tb91gMm5kQ38mpnDR15K50yu-fU_O74V5UDogNdT_tauBOgt5YKpYjU" />
-  </programme>
   <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="custom-1032">
     <title lang="es">SportsCenter: Anuario Not Top Ten</title>
     <desc lang="es">Las jugadas más divertidas y desafortunadas del deporte a lo largo de 2026.</desc>
@@ -5395,18 +5342,6 @@
     <rating system="MJColombia">
       <value>AGE228</value>
     </rating>
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224223000 +0000" channel="custom-1085">
-    <title>Entre familia</title>
-    <category>Interview</category>
-    <icon src="https://iptv-epg.org/images/0sUizv7T74KJ6k_DnA_apwqfkwFxsngHNpEcLOLma9xrC_0sTIPXlGv7whGva5T2Zj6kHLSUSVEdw8VUZBgm19NkrSW9Xc5ADPSd046cAFxJlGMHcUI" />
-    <new />
-  </programme>
-  <programme start="20261224213000 +0000" stop="20261224223000 +0000" channel="custom-1295">
-    <title>Encantadas</title>
-    <desc>Espacio de espectáculos nacionales e internacionales: realeza, Hollywood, glamour, tendencias y belleza.</desc>
-    <category>news</category>
-    <icon src="https://iptv-epg.org/images/-jDfPmD3i3t-QCNWCG9cmfJZhoH8bzmUD-bzYckzxooWtaFiHgJIzpeL3LkuWmFr8XBLCEHmgFsxAHe9EDzs2sN2muOJ8Xukmb4muKQOk1y-EpfUekY" />
   </programme>
   <programme start="20261224213000 -0600" stop="20261224220000 -0600" channel="custom-1074">
     <title lang="es">Notas Destacadas</title>
@@ -5505,13 +5440,6 @@
   <programme start="20261224214100 -0600" stop="20261224214600 -0600" channel="330dtv.co">
     <title lang="es">Peppa Pig</title>
     <sub-title lang="es">Cuidando a la bebé</sub-title>
-  </programme>
-  <programme start="20261224214200 +0000" stop="20261224220900 +0000" channel="custom-1089">
-    <title>Blue Lock</title>
-    <desc>La Asociación de Fútbol de Japón pone en marcha el proyecto "Blue Lock" con el objetivo de formar a delanteros de élite. Así, los 300 estudiantes de bachillerato convocados se esfuerzan al máximo, aspirando a convertirse en el mejor delantero.</desc>
-    <category>Anime</category>
-    <category>Drama</category>
-    <icon src="https://iptv-epg.org/images/Vdc472pAsDTvfLqmmuypA1QYrdtDauqBGoKiAkzk6CSW1Wd4XfJ_g_qB7_og8B0k29XcxW3_r-mt28xPOPU92rV7iYwEvahz5608bYTBrQYNLgFTQQjv" />
   </programme>
   <programme start="20261224214200 +0000" stop="20261224232500 +0000" channel="custom-1212">
     <title lang="es">Cómo entrenar a tu dragón 2</title>
@@ -5652,13 +5580,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261224215500 +0000" stop="20261224225000 +0000" channel="custom-1247">
-    <title>The Son</title>
-    <desc>El ascenso al poder de la familia McCullough a través del negocio petrolero, hecho que la convirtió en una de las dinastías más poderosas de Texas. El patriarca, Eli, transforma su inocencia bondadosa en violencia y paranoia al enriquecer.</desc>
-    <category>Historical drama</category>
-    <category>Western</category>
-    <icon src="https://iptv-epg.org/images/9P7LNjtXcN2a0-RX1GqWgXx2auM5cXmbnlXbEwco_BC_pNkN059bvIe1xuBc87zMuq9fvdhhvwRyDPpZZZZORk9aHP8j5EixsYfunTEzfKCue_SEC3Y" />
-  </programme>
   <programme start="20261224215500 +0000" stop="20261224221500 +0000" channel="movistar.lch2358">
     <title lang="es">Una casa de locos</title>
     <sub-title lang="es">Ha caído un inspector; Uno entre un millón</sub-title>
@@ -5798,15 +5719,6 @@
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="movistar.lch6309">
-    <title>Lobo del Aire</title>
-    <desc>Un piloto usa un helicóptero de ataque de alta tecnología para combatir el crimen.</desc>
-    <category>Drama</category>
-    <category>Action</category>
-    <category>Adventure</category>
-    <category>Science fiction</category>
-    <icon src="https://iptv-epg.org/images/-kxya_y4_m3cbr3je5HvvwL9lNKylmiknKDwb61FFCK6bQDr7S-h8531iq2Y-3OECK0cjWX-3lEnw4l6x0J96ZsGuk4hfCFbVA0yAJkBH71UKtQr" />
-  </programme>
   <programme start="20261224220000 -0600" stop="20261224230000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">El Confesionario</title>
   </programme>
@@ -5895,12 +5807,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261224220900 +0000" stop="20261224223500 +0000" channel="custom-1089">
-    <title>Justice League</title>
-    <desc>Diagnosticado con un caso incurable de veneno de kriptón, Lex Luthor acusa a Superman e intenta destruir el superhéroe y el resto de la Liga de Justicia.</desc>
-    <category>family</category>
-    <icon src="https://iptv-epg.org/images/1i06oaA-uplwX6Cv5x9d8sWNyIai_1buCu0cP71WyMlTUWRrnNaJykcGh82sGPT3AVA-F-EhrdzLUMVPZXQ6WPtFlOVldmX5jUgnmmZvQ71q_tPU9Q" />
-  </programme>
   <programme start="20261224221000 +0000" stop="20261225002900 +0000" channel="202dtv.pe">
     <title lang="es">Home Alone</title>
     <desc lang="es">Un encantador niño de 8 años desafía a un torpe par de ladrones cuando, accidentalmente, sus padres lo olvidan en casa.</desc>
@@ -5919,12 +5825,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261224221000 +0000" stop="20261224235000 +0000" channel="custom-1231">
-    <title>Beetlejuice, el súper fantasma</title>
-    <desc>Una pareja que acaba de morir contrata a un fantasma vulgar para asustar a los nuevos ocupantes de su casa.</desc>
-    <category>movie</category>
-    <icon src="https://iptv-epg.org/images/YT5FayQuRVn9owykIiepPp9c34Z2DHo_mvyjZK2jVIfhEI5PhegzQKVhImfsAW9hiEmUdj3UOuzSFEmAvHMIiN5RK_r1umdcURtGC_JbeHGvMUw" />
   </programme>
   <programme start="20261224221100 +0000" stop="20261224221600 +0000" channel="custom-1220">
     <title lang="es">Mira lo que encontré</title>
@@ -5998,13 +5898,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261224222000 +0000" stop="20261224231000 +0000" channel="custom-1009">
-    <title>Blue Bloods</title>
-    <desc>Frank trabaja con un soplón que asegura tener pruebas de casos de abuso de poder cometidos por la policía de Nueva York. Además, Danny y Baez investigan a una mujer que fue golpeada por un auto.</desc>
-    <category>Crime drama</category>
-    <category>Action</category>
-    <icon src="https://iptv-epg.org/images/InWZsFMHDtgh5jYZK6-fVcoQ2ugSuizXDgxRIarM680gm9EOI4lYeWENsPthXcLetu8AebKKKNMDLLbv56IF6B9fP7lUnX2YrXFJovLtAluZilNVyHU" />
   </programme>
   <programme start="20261224222200 +0000" stop="20261224222800 +0000" channel="custom-1220">
     <title lang="es">Mini Matinee</title>
@@ -6081,19 +5974,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261224223000 +0000" stop="20261224233000 +0000" channel="custom-1085">
-    <title>Destaques</title>
-    <desc>Se presentan temas de interés social, destacados, variados y actuales. Se entrevista a especialistas que ejercen su especialidad en el día a día, brindando información clara y práctica, todo con un enfoque espiritual.</desc>
-    <category>talk</category>
-    <icon src="https://iptv-epg.org/images/aCF1MRRxLZ_GtSSktxnKnAQz3H90m-oqIxoFixGWZiMKuLKzWsB6SnDmUUKEX21mq-ZXvn2UrJhREhrW8dX2VE8u09z_OEkvZsJJlWOu8b5tmj6axuA" />
-    <new />
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261225003000 +0000" channel="custom-1295">
-    <title>Que te lo digo</title>
-    <desc>Se habla de las novedades en el mundo del espectáculo.</desc>
-    <category>news</category>
-    <icon src="https://iptv-epg.org/images/rfOt2390repfk7eavOejJHMSuetVlJA40ZW6ufTarLqktZAXFJbcjiWg28-wLtJbTidDNEWkIyy1y88ZgcAdAAaECYvO-YvZeEZl4l_DYK2uBsSpdzoG" />
-  </programme>
   <programme start="20261224223000 -0600" stop="20261224230000 -0600" channel="custom-1042">
     <title lang="es">FIBA 3X3 Manama</title>
     <desc lang="es">Disfruta de lo partidos del Tour Mundial de Baloncesto 3x3 de la FIBA 2026 en su parada de Manama. Las mejores selecciones de baloncesto 3x3 del mundo disputan una de las últimas etapas antes de la final del Tour Mundial.</desc>
@@ -6134,14 +6014,6 @@
     <rating system="MJColombia">
       <value>AGE228</value>
     </rating>
-  </programme>
-  <programme start="20261224223500 +0000" stop="20261224230100 +0000" channel="custom-1089">
-    <title>Young Justice</title>
-    <desc>Una serie de armas avanzadas fueron robadas en fábricas y repartidas por Europa. Batman envía de incógnito a Robin, Miss Martian, Superboy y Artemisa al circo Haley.</desc>
-    <category>Animated</category>
-    <category>Action</category>
-    <category>Adventure</category>
-    <icon src="https://iptv-epg.org/images/qA_LteOx76mQOVNBZur2MF4Tiaa5hUgpDAGp35jcF3mrwhFX7pw7fNi8H8SvmGKg8OYX7uGyvv3y5l0czWP7LUn_hWfMA5A2URKmsg_At_XkO6b7wPA" />
   </programme>
   <programme start="20261224223600 +0000" stop="20261224225100 +0000" channel="food-network.teleclub">
     <title lang="es">Un show más</title>
@@ -6316,13 +6188,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261224225000 +0000" stop="20261224234000 +0000" channel="custom-1247">
-    <title>The Son</title>
-    <desc>El ascenso al poder de la familia McCullough a través del negocio petrolero, hecho que la convirtió en una de las dinastías más poderosas de Texas. El patriarca, Eli, transforma su inocencia bondadosa en violencia y paranoia al enriquecer.</desc>
-    <category>Historical drama</category>
-    <category>Western</category>
-    <icon src="https://iptv-epg.org/images/9P7LNjtXcN2a0-RX1GqWgXx2auM5cXmbnlXbEwco_BC_pNkN059bvIe1xuBc87zMuq9fvdhhvwRyDPpZZZZORk9aHP8j5EixsYfunTEzfKCue_SEC3Y" />
-  </programme>
   <programme start="20261224225100 +0000" stop="20261224234000 +0000" channel="ANIMAL.PLANET.HD.(Animal.Planet.HD).pe">
     <title lang="es">Guardianes al rescate</title>
     <sub-title lang="es">No todo es lo que parece</sub-title>
@@ -6407,9 +6272,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225003500 +0000" channel="760dtv.cl">
-    <title>La desalmada</title>
   </programme>
   <programme start="20261224230000 +0000" stop="20261224232500 +0000" channel="NICK.JR.OTT.(Nick.Jr).pe">
     <title lang="es">Manual HexVet sobre Criaturas Mágicas</title>
@@ -6549,13 +6411,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="movistar.lch6309">
-    <title>Kung Fu</title>
-    <desc>Luego de una estadía en un monasterio en China, Nicky Shen regresa y se encuentra con una ciudad invadida por el crimen y la corrupción. Entonces, decide usar sus habilidades en las artes marciales y los valores Shaolin para proteger a su comunidad.</desc>
-    <category>Drama</category>
-    <category>Martial arts</category>
-    <icon src="https://iptv-epg.org/images/aDbae1DbgQt0xkA9H8WG61_3edUpzDl3YEnkub04hbjsI7i3ZTeyHVtNrBAAIZMuntJ-jgUlKuhMIIbEmxq9oqy-iJTfhnHqXvEBSU_Y8vfogQ0XBWWL" />
-  </programme>
   <programme start="20261224230000 -0600" stop="20261225000000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Occidente</title>
   </programme>
@@ -6581,12 +6436,6 @@
   </programme>
   <programme start="20261224230000 -0600" stop="20261224233000 -0600" channel="custom-1339">
     <title lang="es">Renacer</title>
-  </programme>
-  <programme start="20261224230100 +0000" stop="20261224232700 +0000" channel="custom-1089">
-    <title>Batman: The Brave and the Bold</title>
-    <desc>El defensor con capa se une a otros héroes en nuevas aventuras basadas en la serie de cómics "The Brave and the Bold".</desc>
-    <category>family</category>
-    <icon src="https://iptv-epg.org/images/v3xUjNgHz8z4TIaP2m9ot0nKaMK_egB_GtmLivo3iAFQLin4jyevuHDkjSWN8zhsY5asjhih2x-7HdOg-BeSCQn4d_L18eytkqcfhlfwuc3N36d1YQ" />
   </programme>
   <programme start="20261224230100 +0000" stop="20261225011600 +0000" channel="mitv.tnt">
     <title lang="es">Harry Potter y la Orden del Fénix</title>
@@ -6689,13 +6538,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261224231000 +0000" stop="20261225000000 +0000" channel="custom-1009">
-    <title>Blue Bloods</title>
-    <desc>Danny tiene que trabajar con Anthony para encontrar al asesino de un testigo; Robert Lewis intenta obligar a Frank a apoyar públicamente la investigación del Procurador General sobre el uso excesivo de la fuerza por parte de la policía.</desc>
-    <category>Crime drama</category>
-    <category>Action</category>
-    <icon src="https://iptv-epg.org/images/MCDd7IHdktyhUPuBogT-r3Y0ADRek0tZqFsgvkvA-2nJarAIO3wGqbWkpwrs5fqKnUvAkxTkbFoS-eIuqr-dsm0KKr9umkcijqprWrH8wpHGIPWm5EQU" />
   </programme>
   <programme start="20261224231000 +0000" stop="20261225010000 +0000" channel="custom-1016">
     <title lang="es">La máscara</title>
@@ -6883,16 +6725,6 @@
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261224232700 +0000" stop="20261224235300 +0000" channel="custom-1089">
-    <title>Dragon Ball Daima</title>
-    <desc>Obligados a atravesar el Tercer Mundo Demoníaco a pie, Goku y sus compañeros se detienen en un autocine solitario por el camino. Allí encuentran algunos recuerdos extraños, y a una mujer Majin bastante parlanchina y estrafalaria junto a su marido.</desc>
-    <category>Anime</category>
-    <category>Action</category>
-    <category>Adventure</category>
-    <category>Comedy drama</category>
-    <category>Fantasy</category>
-    <icon src="https://iptv-epg.org/images/__E29qVUN8J-6G18OmAV9tOfazUN47gAHfiBBbMKh1Yi57fJbTyxxpjLjhjaKsc1FnbVOF3-wCSN1iVVZa9fE3jYTh7JmN7vj3dSkmbrhalo6hsv7uc" />
-  </programme>
   <programme start="20261224232700 -0600" stop="20261224235300 -0600" channel="330dtv.co">
     <title lang="es">Peppa Pig</title>
     <sub-title lang="es">La mascota ganadora / Telarañas / Tanto ruido / Pide un deseo / El espectáculo de Navidad</sub-title>
@@ -6975,14 +6807,6 @@
     <rating system="ES">
       <value>-1</value>
     </rating>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="custom-1085">
-    <title>Controversia</title>
-    <desc>Programa de debate con un panel conformado íntegramente por jóvenes. Preguntas, argumentos y entrevistas.</desc>
-    <category>Religious</category>
-    <category>Debate</category>
-    <icon src="https://iptv-epg.org/images/_UaKPYvb20PF7Mmtz9JjxGUEh_CurckIMu5CDvJJt9UXLlwIsgrBImWyNizBUn9cJ7pZbMzP73E3rY6bX71HnLXLaYO8RvNb5-7mlsjDgMRZIscxDGk" />
-    <new />
   </programme>
   <programme start="20261224233000 +0000" stop="20261225043000 +0000" channel="custom-1292">
     <title lang="en">Rory's Greatest Rounds</title>
@@ -7119,12 +6943,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261224234000 +0000" stop="20261225003000 +0000" channel="custom-1247">
-    <title>Crímenes reales: ¿Sucedió aquí?</title>
-    <desc>Se exploran casos de asesinato en pequeños pueblos de todo Estados Unidos. Familiares y personas de la zona explican el impacto de cada historia, así como los desafíos que enfrenta la justicia en los pequeños pueblos.</desc>
-    <category>Crime drama</category>
-    <icon src="https://iptv-epg.org/images/KFB-EAfzNxoOrzwodun8U6sSZbU9LZNDTSLWQsI0Aa6eQrE_FcosELddi0GiDWpOxQAR6j89OR3oUXqF-ae-MriSKaWgcCU_Ct1863_2q57PVc5_8DUR" />
   </programme>
   <programme start="20261224234400 +0000" stop="20261225014900 +0000" channel="custom-1225">
     <title lang="es">Aquaman y el reino perdido</title>
@@ -7327,12 +7145,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261224235800 +0000" stop="20261225002300 +0000" channel="custom-1089">
-    <title>Dragon Ball Z</title>
-    <desc>Tien se sacrifica para detener a Cell y permitir que el No. 18 escape, evitando lo peor. Goku se apura en la batalla para ayudar a sus amigos.</desc>
-    <category>family</category>
-    <icon src="https://iptv-epg.org/images/WI5_2Ve9yBiGldexnEPeXcbvAiITpCXhTrp9EizJYnNNErGeIpPuBnheKtHZxbWwNA4jH6BuHYcGPOcW_qWZWdb6d221k2K7ERMzLxSrYut1y5ynQSU" />
-  </programme>
   <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="2047mvstr.pe">
     <title lang="es">Matemáticas 1</title>
     <desc lang="es">Clases educativas de matemáticas para estudiantes del primer año de secundaria.</desc>
@@ -7446,13 +7258,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225005000 +0000" channel="custom-1009">
-    <title>Blue Bloods</title>
-    <desc>Una mujer se convierte en la principal sospechosa del crimen de su expareja; Eddie se pone celoso cuando Jamie deja que una joven mujer llegue repentinamente a su departamento; un sargento fuera de servicio falla al interceder en un robo.</desc>
-    <category>Crime drama</category>
-    <category>Action</category>
-    <icon src="https://iptv-epg.org/images/C12lBB86Bvqy0MnyW4ViT14UN-e_p1GWyqQSsUeg2YwZAtkJJPg1nPvvVhUKuU_jGGcxlcKcOqQogpVoq6TwzqdhPB2qmz3K88fRoq5BCJxMh0Q46JQ" />
   </programme>
   <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="custom-1011">
     <title lang="es">Canal no disponible</title>
@@ -7574,14 +7379,6 @@
     <episode-num system="xmltv_ns">2025.1223.</episode-num>
     <episode-num system="original-air-date">2007-12-20 00:00:00</episode-num>
     <previously-shown start="20071220000000" />
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="custom-1085">
-    <title>Caja musical</title>
-    <desc>Los mejores videoclips de música cristiana para encontrar inspiración, fe y melodías que tocan el corazón. Ritmos y mensajes poderosos que fortalecen las conexiones espirituales.</desc>
-    <category>Religious</category>
-    <category>Music</category>
-    <icon src="https://iptv-epg.org/images/ZwXB0Dc3JjWvdcgzTa-mjVBFguqWz6Nqms_oq4xDY6hwW4RIutRaWOQuTrnrM6NM5qO6qw52KoRrZtAVk9JbVRucJ0nqbkYTHCKuS0N23o8CzUtBX_1q" />
-    <new />
   </programme>
   <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="custom-1086">
     <title>Navidad para Todos</title>
@@ -7805,14 +7602,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="movistar.lch6309">
-    <title>Elif</title>
-    <desc>Melek se enamora de Kenan, el hijo favorito de la familia para la que trabajaba. Pero la madre de Kenan la rechaza y la envía lejos a pesar de estar embarazada. La hija de ambos, Elif, nace mientras su padre se casa con otra mujer.</desc>
-    <category>Soap</category>
-    <category>Drama</category>
-    <category>Romance</category>
-    <icon src="https://iptv-epg.org/images/t0w6mYhtyJg9rNo123ONZ8neGJSt4Vg8AHZw-XKSB6yX-EmL_vmLL7l_UOkseYglaWtF13IqFl5O752Awk5V4SX4zb5b3cwfvEUvdNMfwhTBd2Exw8c" />
   </programme>
   <programme start="20261225000000 +0000" stop="20261225030000 +0000" channel="movistar.lch6311">
     <title>Informamos y opinamos</title>
@@ -8285,12 +8074,6 @@
     <title lang="es">Héroes y hermanos</title>
     <sub-title lang="es">El poder de los clones</sub-title>
   </programme>
-  <programme start="20261225002300 +0000" stop="20261225005000 +0000" channel="custom-1089">
-    <title>Dragon Ball Z</title>
-    <desc>Finalmente, Vegeta y Trunks abandonan la Habitación del Espíritu y el Tiempo. El Príncipe de los Saiyajin, sin perder tiempo, vuela hacia Cell.</desc>
-    <category>family</category>
-    <icon src="https://iptv-epg.org/images/bcqTgzMBRszXYMOrFRLCB6KBMn4CG2bfCxK2Tj0YrEPNwBSxUc_0izy-8mFJi2bteyvISEzObyJ_wViX_sLdwd79Sty6qkTtPgCS_oLOm2ra6HZmeDY" />
-  </programme>
   <programme start="20261225002300 +0000" stop="20261225003000 +0000" channel="custom-1243">
     <title>Hi Hi Puffy AmiYumi</title>
     <desc>Las divertidas aventuras de las estrellas del pop japonés Ami Onuki y Yumi Yoshimura, integrantes del dueto de J-Pop Puffy AmiYumi.</desc>
@@ -8593,13 +8376,6 @@
       <value>TVG</value>
     </rating>
   </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="custom-1085">
-    <title>Identidad</title>
-    <desc>En un ambiente ameno, se dan a conocer historias de personas que superaron grandes batallas y fueron curadas por Dios.</desc>
-    <category>Interview</category>
-    <category>Religious</category>
-    <icon src="https://iptv-epg.org/images/4lh-VltymG4VYVtxeYB-xVKcSmpdAWb6BJ4wZH4EcGQmgBp46tInPX3-RKrZt66h7NzyYyJfOuXjEovLSvL0gxEK1wmozewMiCD-pSXYjPjBDg_fvOQ" />
-  </programme>
   <programme start="20261225003000 +0000" stop="20261225020000 +0000" channel="custom-1234">
     <title lang="es">Movistar Deportes</title>
     <sub-title lang="es">Interclubes Pádel: Final Varones 2da</sub-title>
@@ -8635,13 +8411,6 @@
     <rating system="MPAA">
       <value>TVY7</value>
     </rating>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225012500 +0000" channel="custom-1247">
-    <title>Halt &amp; Catch Fire</title>
-    <desc>Drama sobre el auge de la computadora personal desde los ojos de un gran visionario, un ingeniero y una programadora, que arriesgarán todo por hacer realidad su idea de construir una computadora que pueda cambiar el futuro.</desc>
-    <category>Drama</category>
-    <category>Historical drama</category>
-    <icon src="https://iptv-epg.org/images/g09zYxt2LOy_SZtfd75W9FoSkBgDK0LoNSzReXk6T70BV21ie41ZhZnyoQldai8LuxQjm1ZFubZXFfQ7oPVT1bzHMI3OBB8GIAXXFk4loZGXQSXOLT3S" />
   </programme>
   <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="custom-1293">
     <title>Mejor cocina</title>
@@ -9037,12 +8806,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225005000 +0000" stop="20261225011800 +0000" channel="custom-1089">
-    <title>Dragon Ball Z</title>
-    <desc>Vegeta vuela a toda velocidad hasta la ubicación de Cell para matarlo y demostrar su poder superior, mientras Goku y Gohan comienzan sus días de encierro.</desc>
-    <category>family</category>
-    <icon src="https://iptv-epg.org/images/445B9gLfXgqPh8lJwX7MXSGNeavNkjiWRG-Nu4Szr2YENBEpwISsigEyJ9SAaxjTIUOKP3qC6vm0aRvV5h3va82YZLA27UHlg3769oMxmEz9k0mFd-s" />
   </programme>
   <programme start="20261225005000 +0000" stop="20261225005400 +0000" channel="custom-1220">
     <title lang="es">Cierra tus ojos</title>
@@ -9504,13 +9267,6 @@
     <episode-num system="xmltv_ns">2025.1223.</episode-num>
     <episode-num system="original-air-date">2012-10-27 00:00:00</episode-num>
     <previously-shown start="20121027000000" />
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="custom-1085">
-    <title>Revista Nuevo Tiempo</title>
-    <desc>Las buenas noticias de la Iglesia en Sudamérica y el mundo.</desc>
-    <category>Religious</category>
-    <icon src="https://iptv-epg.org/images/DJOpAQcgLwSYMNJAVvdfFxrBRHttjSLkUdYbAaaJmdgsnTaq5qs_Jn6TI3NdzVFTGXrNrJLr0lNdREwSqv0UBWn-HsQ6zFmlrCUV-0sNjD2XjXkVnA" />
-    <new />
   </programme>
   <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="custom-1086">
     <title>Justo a tiempo</title>
@@ -23710,9 +23466,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225080000 -0300" stop="20261225090000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
   <programme start="20261225080000 -0600" stop="20261225090000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Occidente</title>
   </programme>
@@ -24116,33 +23869,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225082043 -0300" stop="20261225083000 -0300" channel="208dtv.cl">
-    <title>The IT Men</title>
-  </programme>
-  <programme start="20261225082043 -0300" stop="20261225084200 -0300" channel="589">
-    <title>Huntington Beach; Sportsheet</title>
-  </programme>
-  <programme start="20261225082043 -0300" stop="20261225085400 -0300" channel="590">
-    <title>Tricked Into Public Sex</title>
-  </programme>
-  <programme start="20261225082043 -0300" stop="20261225093000 -0300" channel="custom-1233">
-    <title>Nannup, día 1 y día 2</title>
-  </programme>
-  <programme start="20261225082043 -0300" stop="20261225090000 -0300" channel="custom-1238">
-    <title>Especial Mundial</title>
-  </programme>
-  <programme start="20261225082043 -0300" stop="20261225084350 -0300" channel="fmh-family.teleclub">
-    <title>Ciudad de sombras</title>
-  </programme>
-  <programme start="20261225082043 -0300" stop="20261225095248 -0300" channel="fmh-movies.teleclub">
-    <title>Pase Libre</title>
-  </programme>
-  <programme start="20261225082043 -0300" stop="20261225120000 -0300" channel="movistar.lch7110">
-    <title>PBO Matinal</title>
-  </programme>
-  <programme start="20261225082043 -0300" stop="20261225083000 -0300" channel="trivu-tv.teleclub">
-    <title>Hey Bear</title>
   </programme>
   <programme start="20261225082300 +0000" stop="20261225083400 +0000" channel="custom-1243">
     <title>Hermano de Jorel</title>
@@ -24589,12 +24315,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225083000 -0300" stop="20261225090000 -0300" channel="208dtv.cl">
-    <title>The Slumber Party</title>
-  </programme>
-  <programme start="20261225083000 -0300" stop="20261225084500 -0300" channel="trivu-tv.teleclub">
-    <title>Hey Bear</title>
-  </programme>
   <programme start="20261225083000 -0600" stop="20261225090000 -0600" channel="custom-1074">
     <title lang="es">In Agro</title>
   </programme>
@@ -24750,9 +24470,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261225084200 -0300" stop="20261225090700 -0300" channel="589">
-    <title>Phoenix; LeLuv</title>
-  </programme>
   <programme start="20261225084300 +0000" stop="20261225090800 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">Fancy Nancy Clancy</title>
     <sub-title lang="es">Nancy. la poete; Mi amiga, ¿Grace?</sub-title>
@@ -24853,14 +24570,8 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261225084500 -0300" stop="20261225090000 -0300" channel="trivu-tv.teleclub">
-    <title>Hey Bear</title>
-  </programme>
   <programme start="20261225084500 -0600" stop="20261225090000 -0600" channel="custom-1339">
     <title lang="es">Cuentazos con efectazos</title>
-  </programme>
-  <programme start="20261225084521 -0300" stop="20261225105459 -0300" channel="fmh-family.teleclub">
-    <title>La Momia 2 Regresa</title>
   </programme>
   <programme start="20261225084600 +0000" stop="20261225090000 +0000" channel="custom-1243">
     <title>Hermano de Jorel</title>
@@ -24982,9 +24693,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225085400 -0300" stop="20261225102400 -0300" channel="590">
-    <title>¿Qué uniforme de p... es ese?</title>
   </programme>
   <programme start="20261225085500 +0000" stop="20261225092000 +0000" channel="NICK.JR.OTT.(Nick.Jr).pe">
     <title lang="es">Rubble &amp; Crew</title>
@@ -25655,18 +25363,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225090000 -0300" stop="20261225093000 -0300" channel="208dtv.cl">
-    <title>Reina de la prepa</title>
-  </programme>
-  <programme start="20261225090000 -0300" stop="20261225113000 -0300" channel="custom-1238">
-    <title>Grêmio vs. Palmeiras</title>
-  </programme>
-  <programme start="20261225090000 -0300" stop="20261225100000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
-  <programme start="20261225090000 -0300" stop="20261225091500 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261225090000 -0600" stop="20261225094800 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
     <title lang="es">Códigos y Conspiraciones</title>
     <sub-title lang="es">Las Vegas</sub-title>
@@ -25794,9 +25490,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225090700 -0300" stop="20261225093100 -0300" channel="589">
-    <title>Passion Diaries</title>
   </programme>
   <programme start="20261225090800 +0000" stop="20261225093200 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">Doctora Juguetes</title>
@@ -25958,9 +25651,6 @@
     <category lang="es">Drama</category>
     <icon src="http://www.reportv.com.ar/buscador/img/Programas/3243212.jpg" />
     <country lang="es">EE. UU</country>
-  </programme>
-  <programme start="20261225091500 -0300" stop="20261225093000 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
   </programme>
   <programme start="20261225091700 -0600" stop="20261225093000 -0600" channel="330dtv.co">
     <title lang="es">Hello Kitty Super Style!</title>
@@ -26433,15 +26123,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225093000 -0300" stop="20261225100000 -0300" channel="208dtv.cl">
-    <title>El niño de compromiso</title>
-  </programme>
-  <programme start="20261225093000 -0300" stop="20261225103000 -0300" channel="custom-1233">
-    <title>Lo mejor de Dsports Fight: Anuario</title>
-  </programme>
-  <programme start="20261225093000 -0300" stop="20261225094500 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261225093000 -0600" stop="20261225094400 -0600" channel="330dtv.co">
     <title lang="es">Hello Kitty Super Style!</title>
     <sub-title lang="es">Caos en el museo</sub-title>
@@ -26473,9 +26154,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225093100 -0300" stop="20261225110100 -0300" channel="589">
-    <title>45YO Cougar Dds in Uniforms</title>
   </programme>
   <programme start="20261225093200 +0000" stop="20261225100000 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">Vampirina</title>
@@ -26675,9 +26353,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261225094500 -0300" stop="20261225100000 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261225094800 +0000" stop="20261225095300 +0000" channel="custom-1220">
     <title lang="es">Stitches</title>
     <desc lang="es">Una niña pequeña juega con sus queridos juguetes. Su héroe es un pequeño cactus que interactúa con todo lo que se cruza en su camino.</desc>
@@ -26764,9 +26439,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225095248 -0300" stop="20261225112527 -0300" channel="fmh-movies.teleclub">
-    <title>Passengers</title>
   </programme>
   <programme start="20261225095300 +0000" stop="20261225095900 +0000" channel="custom-1220">
     <title lang="es">Billy Bam-Bam</title>
@@ -27447,15 +27119,6 @@
     <desc lang="es">Programación oficial publicada en visionsurtv.pe/programacion/ Horario de Perú (America/Lima). La programación puede cambiar sin previo aviso.</desc>
     <category lang="es">Magazine</category>
   </programme>
-  <programme start="20261225100000 -0300" stop="20261225113500 -0300" channel="208dtv.cl">
-    <title>Un milagro navideño</title>
-  </programme>
-  <programme start="20261225100000 -0300" stop="20261225110000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
-  <programme start="20261225100000 -0300" stop="20261225101500 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261225100000 -0600" stop="20261225110000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Estelar</title>
   </programme>
@@ -27804,9 +27467,6 @@
       <value>TVG</value>
     </rating>
   </programme>
-  <programme start="20261225101500 -0300" stop="20261225103000 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261225101500 -0600" stop="20261225114000 -0600" channel="custom-1337">
     <title lang="es">Banda y Max</title>
   </programme>
@@ -27954,9 +27614,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261225102400 -0300" stop="20261225115200 -0300" channel="590">
-    <title>Locas universitarias necesitan una dura lección</title>
   </programme>
   <programme start="20261225102500 +0000" stop="20261225110000 +0000" channel="8577mvstr.pe">
     <title>Mañana de oración: Oficio de lectura</title>
@@ -28335,12 +27992,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225103000 -0300" stop="20261225130000 -0300" channel="custom-1233">
-    <title>Final: Estados Unidos vs. Polonia</title>
-  </programme>
-  <programme start="20261225103000 -0300" stop="20261225104500 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261225103000 -0600" stop="20261225110000 -0600" channel="custom-1042">
     <title lang="es">FIBA 3X3 Hong Kong</title>
     <desc lang="es">Revive lo mejor de los partidos disputados durante la parada en Hong Kong del FIBA 3X3 World Tour.</desc>
@@ -28611,9 +28262,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261225104500 -0300" stop="20261225110000 -0300" channel="trivu-tv.teleclub">
-    <title>Altavoz</title>
-  </programme>
   <programme start="20261225104700 +0000" stop="20261225105200 +0000" channel="custom-1220">
     <title lang="es">LaLe Ki LoLu</title>
     <desc lang="es">Lale y Lolu se embarcan en una divertida aventura por el mundo mágico de los cuentos de hadas, interactuando entre sí a través del sonido.</desc>
@@ -28763,9 +28411,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261225105608 -0300" stop="20261225122316 -0300" channel="fmh-family.teleclub">
-    <title>Ice Girls Daro</title>
   </programme>
   <programme start="20261225105700 +0000" stop="20261225123400 +0000" channel="517dtv.cl">
     <title>Terror en lo profundo</title>
@@ -29534,12 +29179,6 @@
     <desc lang="es">Programación oficial publicada en visionsurtv.pe/programacion/ Horario de Perú (America/Lima). La programación puede cambiar sin previo aviso.</desc>
     <category lang="es">Noticias</category>
   </programme>
-  <programme start="20261225110000 -0300" stop="20261225120000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
-  <programme start="20261225110000 -0300" stop="20261225111500 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261225110000 -0600" stop="20261225120000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">Región más noticias - Occidente</title>
   </programme>
@@ -29600,9 +29239,6 @@
     <rating system="MPAA">
       <value>TVY7</value>
     </rating>
-  </programme>
-  <programme start="20261225110100 -0300" stop="20261225123100 -0300" channel="589">
-    <title>Coated Latina Cuties</title>
   </programme>
   <programme start="20261225110200 +0000" stop="20261225133000 +0000" channel="congreso-tv.teleclub">
     <title lang="es">Comisión Séptima de Senado</title>
@@ -29839,9 +29475,6 @@
     <episode-num system="xmltv_ns">2025.1224.</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261225111500 -0300" stop="20261225113000 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261225112000 +0000" stop="20261225114000 +0000" channel="207dtv">
     <title lang="es">¿Quién da má$?</title>
     <sub-title lang="es">Grandes hallazgos de Mary</sub-title>
@@ -29978,9 +29611,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225112527 -0300" stop="20261225125630 -0300" channel="fmh-movies.teleclub">
-    <title>Paul Blart  Mall Cop</title>
   </programme>
   <programme start="20261225112600 +0000" stop="20261225112800 +0000" channel="custom-1220">
     <title lang="es">Canciones &amp; rimas</title>
@@ -30349,12 +29979,6 @@
     <episode-num system="original-air-date">2013-05-06 00:00:00</episode-num>
     <previously-shown start="20130506000000" />
   </programme>
-  <programme start="20261225113000 -0300" stop="20261225120000 -0300" channel="custom-1238">
-    <title>Agostina Hein</title>
-  </programme>
-  <programme start="20261225113000 -0300" stop="20261225114500 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261225113000 -0600" stop="20261225120000 -0600" channel="custom-1074">
     <title lang="es">Con Lo Nuestro (Esp)</title>
   </programme>
@@ -30412,9 +30036,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225113500 -0300" stop="20261225131000 -0300" channel="208dtv.cl">
-    <title>A Christmas Treasure</title>
   </programme>
   <programme start="20261225113600 +0000" stop="20261225114200 +0000" channel="custom-1220">
     <title lang="es">Billy Bam-Bam</title>
@@ -30575,9 +30196,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261225114500 -0300" stop="20261225120000 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261225114700 +0000" stop="20261225123500 +0000" channel="ID.HD.-.INVESTIGATION.DISCOVERY.HD.(Invest.DiscoveryHD).pe">
     <title lang="es">Investigación en curso</title>
     <sub-title lang="es">Adonde las pistas nos lleven</sub-title>
@@ -30684,9 +30302,6 @@
   <programme start="20261225115100 -0600" stop="20261225121300 -0600" channel="330dtv.co">
     <title lang="es">Mermaid Magic</title>
     <sub-title lang="es">El poder de las perlas</sub-title>
-  </programme>
-  <programme start="20261225115200 -0300" stop="20261225132200 -0300" channel="590">
-    <title>MILFs in Action: Mature Seductions</title>
   </programme>
   <programme start="20261225115300 +0000" stop="20261225133300 +0000" channel="custom-1008">
     <title lang="es">Instinto predador</title>
@@ -31430,18 +31045,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225120000 -0300" stop="20261225140000 -0300" channel="custom-1238">
-    <title>España vs. Bélgica</title>
-  </programme>
-  <programme start="20261225120000 -0300" stop="20261225130000 -0300" channel="custom-1334">
-    <title>Programación Infantil</title>
-  </programme>
-  <programme start="20261225120000 -0300" stop="20261225160000 -0300" channel="movistar.lch7110">
-    <title>Héctor Felipe en PBO</title>
-  </programme>
-  <programme start="20261225120000 -0300" stop="20261225121500 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261225120000 -0600" stop="20261225130000 -0600" channel="arpegio-tv.teleclub">
     <title lang="es">MI XELAJÚ TV</title>
   </programme>
@@ -31654,9 +31257,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225121500 -0300" stop="20261225123000 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261225121600 +0000" stop="20261225123800 +0000" channel="custom-1054">
     <title lang="es">Nuestro hogar en la montaña</title>
     <sub-title lang="es">Casa en Bountiful, Utah</sub-title>
@@ -31831,9 +31431,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225122421 -0300" stop="20261225135959 -0300" channel="fmh-family.teleclub">
-    <title>Happy Tears</title>
   </programme>
   <programme start="20261225122500 +0000" stop="20261225132000 +0000" channel="627">
     <title lang="es">Double Play</title>
@@ -32154,9 +31751,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225123000 -0300" stop="20261225124500 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261225123000 -0600" stop="20261225130000 -0600" channel="custom-1042">
     <title lang="es">FIBA 3X3 Manama</title>
     <desc lang="es">No hay información disponible.</desc>
@@ -32167,9 +31761,6 @@
   </programme>
   <programme start="20261225123000 -0600" stop="20261225130000 -0600" channel="custom-1276">
     <title lang="es">Manos a la olla</title>
-  </programme>
-  <programme start="20261225123100 -0300" stop="20261225125500 -0300" channel="589">
-    <title>Passion Diaries</title>
   </programme>
   <programme start="20261225123300 +0000" stop="20261225132000 +0000" channel="732dtv.cl">
     <title lang="es">Legado salvaje</title>
@@ -32516,9 +32107,6 @@
       <quality>HDTV</quality>
     </video>
   </programme>
-  <programme start="20261225124500 -0300" stop="20261225130000 -0300" channel="trivu-tv.teleclub">
-    <title>La interna</title>
-  </programme>
   <programme start="20261225124600 +0000" stop="20261225125000 +0000" channel="custom-1220">
     <title lang="es">La Pequeña Pandilla</title>
     <desc lang="es">El bebé mariposa y sus amigos animales recuerdan momentos divertidos que han compartido. Juntos consiguen superar cualquier dificultad porque saben que seguir siendo amigos es lo más importante del mundo.</desc>
@@ -32714,12 +32302,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261225125500 -0300" stop="20261225131900 -0300" channel="589">
-    <title>Passion Diaries</title>
-  </programme>
-  <programme start="20261225125630 -0300" stop="20261225142755 -0300" channel="fmh-movies.teleclub">
-    <title>Paulie</title>
   </programme>
   <programme start="20261225125800 +0000" stop="20261225130300 +0000" channel="custom-1220">
     <title lang="es">Mira lo que encontré</title>
@@ -33299,14 +32881,8 @@
     <desc lang="es">Programación oficial publicada en visionsurtv.pe/programacion/ Horario de Perú (America/Lima). La programación puede cambiar sin previo aviso.</desc>
     <category lang="es">Política</category>
   </programme>
-  <programme start="20261225130000 -0300" stop="20261225133000 -0300" channel="custom-1233">
-    <title>Especial Montoya</title>
-  </programme>
   <programme start="20261225130000 -0300" stop="20261225140000 -0300" channel="custom-1334">
     <title>Programación Infantil</title>
-  </programme>
-  <programme start="20261225130000 -0300" stop="20261225131500 -0300" channel="trivu-tv.teleclub">
-    <title>Mundo esotérico</title>
   </programme>
   <programme start="20261225130000 -0600" stop="20261225132400 -0600" channel="330dtv.co">
     <title lang="es">Peppa Pig</title>
@@ -33637,9 +33213,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261225131000 -0300" stop="20261225145500 -0300" channel="208dtv.cl">
-    <title>Camino a Belén</title>
-  </programme>
   <programme start="20261225131100 -0300" stop="20261225151400 -0300" channel="custom-1232">
     <title lang="es">Desangrando a Silicon Valley</title>
     <desc lang="es">Conoce la historia del fraude masivo detrás de Theranos, la empresa billonaria que prometió revolucionar el mundo con su nuevo método de análisis sanguíneo, y la increíble capacidad para el engaño de su CEO, Elizabeth Holmes.</desc>
@@ -33787,9 +33360,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225131500 -0300" stop="20261225133000 -0300" channel="trivu-tv.teleclub">
-    <title>Mundo esotérico</title>
-  </programme>
   <programme start="20261225131600 +0000" stop="20261225132100 +0000" channel="custom-1220">
     <title lang="es">LaLe Ki LoLu</title>
     <desc lang="es">Lale y Lolu se embarcan en una divertida aventura por el mundo mágico de los cuentos de hadas, interactuando entre sí a través del sonido.</desc>
@@ -33838,9 +33408,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225131900 -0300" stop="20261225134300 -0300" channel="589">
-    <title>Dream Dates Elite</title>
   </programme>
   <programme start="20261225132000 +0000" stop="20261225141500 +0000" channel="627">
     <title lang="es">Rocool-A</title>
@@ -33936,9 +33503,6 @@
       <value>TVY7</value>
     </rating>
   </programme>
-  <programme start="20261225132200 -0300" stop="20261225144900 -0300" channel="590">
-    <title>MILF Lesbians Do Their Frenemies</title>
-  </programme>
   <programme start="20261225132400 -0600" stop="20261225134900 -0600" channel="330dtv.co">
     <title lang="es">Peppa Pig</title>
     <sub-title lang="es">¡Aventura espacial! / La estación de bomberos / Sr. Toribio, el profesor / El juego de busc</sub-title>
@@ -34015,6 +33579,33 @@
     <rating system="MPAA">
       <value>TVY7</value>
     </rating>
+  </programme>
+  <programme start="20261225132815 -0300" stop="20261225145500 -0300" channel="208dtv.cl">
+    <title>Camino a Belén</title>
+  </programme>
+  <programme start="20261225132815 -0300" stop="20261225134300 -0300" channel="589">
+    <title>Dream Dates Elite</title>
+  </programme>
+  <programme start="20261225132815 -0300" stop="20261225144900 -0300" channel="590">
+    <title>MILF Lesbians Do Their Frenemies</title>
+  </programme>
+  <programme start="20261225132815 -0300" stop="20261225133000 -0300" channel="custom-1233">
+    <title>Especial Montoya</title>
+  </programme>
+  <programme start="20261225132815 -0300" stop="20261225140000 -0300" channel="custom-1238">
+    <title>España vs. Bélgica</title>
+  </programme>
+  <programme start="20261225132815 -0300" stop="20261225135138 -0300" channel="fmh-family.teleclub">
+    <title>Sin información</title>
+  </programme>
+  <programme start="20261225132815 -0300" stop="20261225142754 -0300" channel="fmh-movies.teleclub">
+    <title>Paulie</title>
+  </programme>
+  <programme start="20261225132815 -0300" stop="20261225160000 -0300" channel="movistar.lch7110">
+    <title>Héctor Felipe en PBO</title>
+  </programme>
+  <programme start="20261225132815 -0300" stop="20261225133000 -0300" channel="trivu-tv.teleclub">
+    <title>Mundo esotérico</title>
   </programme>
   <programme start="20261225132900 +0000" stop="20261225143700 +0000" channel="custom-1225">
     <title lang="es">Harry Potter and the Philosopher's Stone</title>
@@ -34815,6 +34406,9 @@
       <value>AGE229</value>
     </rating>
   </programme>
+  <programme start="20261225135138 -0300" stop="20261225152717 -0300" channel="fmh-family.teleclub">
+    <title>Happy Tears</title>
+  </programme>
   <programme start="20261225135300 +0000" stop="20261225144100 +0000" channel="HISTORY.CHANNEL.HD.(HistoryHD).pe">
     <title lang="es">La Tierra sin humanos</title>
     <title lang="en">Life After People</title>
@@ -35501,9 +35095,6 @@
       <value>TVY7</value>
     </rating>
   </programme>
-  <programme start="20261225140113 -0300" stop="20261225152615 -0300" channel="fmh-family.teleclub">
-    <title>Lo que el agua se llevó</title>
-  </programme>
   <programme start="20261225140200 +0000" stop="20261225141500 +0000" channel="custom-1063">
     <title lang="es">DW News Focus</title>
     <desc lang="es">A focused overview of the stories shaping the world, bringing together the latest international developments and essential context. From politics and economics to society, technology and major global events, the program examines the issues making headlines and explains why they matter. Clear reporting, key facts and concise analysis provide viewers with a deeper understanding of the day's most significant news and the forces behind the headlines.</desc>
@@ -35996,8 +35587,8 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261225142755 -0300" stop="20261225173100 -0300" channel="fmh-movies.teleclub">
-    <title>Pearl Harbor</title>
+  <programme start="20261225142754 -0300" stop="20261225152754 -0300" channel="fmh-movies.teleclub">
+    <title>Sin información</title>
   </programme>
   <programme start="20261225142900 +0000" stop="20261225151500 +0000" channel="custom-1054">
     <title lang="es">¿Por qué compré esta casa?</title>
@@ -37843,8 +37434,11 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261225152730 -0300" stop="20261225170537 -0300" channel="fmh-family.teleclub">
-    <title>El Proximo Viernes</title>
+  <programme start="20261225152754 -0300" stop="20261225162754 -0300" channel="fmh-movies.teleclub">
+    <title>Sin información</title>
+  </programme>
+  <programme start="20261225152831 -0300" stop="20261225165333 -0300" channel="fmh-family.teleclub">
+    <title>Lo que el agua se llevó</title>
   </programme>
   <programme start="20261225152900 +0000" stop="20261225165900 +0000" channel="HISTORY.CHANNEL.HD.(HistoryHD).pe">
     <title lang="es">El precio de la historia en la carretera</title>
@@ -39576,6 +39170,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261225162754 -0300" stop="20261225172754 -0300" channel="fmh-movies.teleclub">
+    <title>Sin información</title>
+  </programme>
   <programme start="20261225162800 -0600" stop="20261225165300 -0600" channel="330dtv.co">
     <title lang="es">Peppa Pig</title>
     <sub-title lang="es">En las rocas / Animalitos/ Casitas / La riña / Emilia la Elefanta</sub-title>
@@ -40243,6 +39840,9 @@
     <episode-num system="xmltv_ns">2025.1224.</episode-num>
     <episode-num system="original-air-date">2010-11-22 00:00:00</episode-num>
     <previously-shown start="20101122000000" />
+  </programme>
+  <programme start="20261225165448 -0300" stop="20261225183255 -0300" channel="fmh-family.teleclub">
+    <title>El Proximo Viernes</title>
   </programme>
   <programme start="20261225165500 +0000" stop="20261225192200 +0000" channel="517dtv.cl">
     <title>Corazones de hierro</title>
@@ -41083,9 +40683,6 @@
     <episode-num system="original-air-date">2009-08-19 00:00:00</episode-num>
     <previously-shown start="20090819000000" />
   </programme>
-  <programme start="20261225170615 -0300" stop="20261225185042 -0300" channel="fmh-family.teleclub">
-    <title>Robo en las Alturas</title>
-  </programme>
   <programme start="20261225170800 +0000" stop="20261225171000 +0000" channel="custom-1220">
     <title lang="es">Canciones &amp; rimas</title>
     <desc lang="es">Divertidos videos animados de canciones infantiles populares de todo el mundo cantadas por niños.</desc>
@@ -41438,6 +41035,9 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261225172754 -0300" stop="20261225173059 -0300" channel="fmh-movies.teleclub">
+    <title>Sin información</title>
   </programme>
   <programme start="20261225172900 +0000" stop="20261225180000 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">Bluey</title>
@@ -41807,6 +41407,9 @@
   <programme start="20261225173000 -0600" stop="20261225174500 -0600" channel="custom-1339">
     <title lang="es">La Estrategia del Caracol</title>
   </programme>
+  <programme start="20261225173059 -0300" stop="20261225195215 -0300" channel="fmh-movies.teleclub">
+    <title>Peligro Inminente</title>
+  </programme>
   <programme start="20261225173100 +0000" stop="20261225182100 +0000" channel="ANIMAL.PLANET.HD.(Animal.Planet.HD).pe">
     <title lang="es">El último de su especie</title>
     <sub-title lang="es">El tigre de Java</sub-title>
@@ -41849,9 +41452,6 @@
     <rating system="MPAA">
       <value>TVG</value>
     </rating>
-  </programme>
-  <programme start="20261225173100 -0300" stop="20261225195215 -0300" channel="fmh-movies.teleclub">
-    <title>Peligro Inminente</title>
   </programme>
   <programme start="20261225173200 +0000" stop="20261225192400 +0000" channel="custom-1214">
     <title lang="es">Rápido y furioso: Reto Tokio</title>
@@ -43600,6 +43200,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261225183333 -0300" stop="20261225201800 -0300" channel="fmh-family.teleclub">
+    <title>Robo en las Alturas</title>
+  </programme>
   <programme start="20261225183500 +0000" stop="20261225193000 +0000" channel="865mvstr.cl">
     <title lang="es">Rescate en el Pacífico salvaje</title>
     <sub-title lang="es">Batalla para salvar a un león marino</sub-title>
@@ -43820,9 +43423,6 @@
   </programme>
   <programme start="20261225185000 -0600" stop="20261225201000 -0600" channel="custom-1337">
     <title lang="es">Las imperdibles BDX</title>
-  </programme>
-  <programme start="20261225185213 -0300" stop="20261225202934 -0300" channel="fmh-family.teleclub">
-    <title>Pequeña Princesita</title>
   </programme>
   <programme start="20261225185300 +0000" stop="20261225193700 +0000" channel="DISCOVERY.TURBO.(Disc.Turbo).pe">
     <title lang="es">El dúo mecánico</title>
@@ -45812,7 +45412,7 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261225195215 -0300" stop="20261225212553 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261225195215 -0300" stop="20261225212552 -0300" channel="fmh-movies.teleclub">
     <title>Peligrosamente Infiltrada</title>
   </programme>
   <programme start="20261225195500 +0000" stop="20261225200000 +0000" channel="custom-1220">
@@ -46727,6 +46327,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261225201931 -0300" stop="20261225215652 -0300" channel="fmh-family.teleclub">
+    <title>Pequeña Princesita</title>
+  </programme>
   <programme start="20261225202000 +0000" stop="20261225211000 +0000" channel="892mvstr.cl">
     <title>Toma mi mano</title>
     <desc>La historia de una chica llamada Azra que estudia en Estados Unidos para ser cocinera profesional.</desc>
@@ -47198,9 +46801,6 @@
   </programme>
   <programme start="20261225203000 -0600" stop="20261225210000 -0600" channel="custom-1339">
     <title lang="es">La tonga</title>
-  </programme>
-  <programme start="20261225203042 -0300" stop="20261225220727 -0300" channel="fmh-family.teleclub">
-    <title>Bobby Z Identidad Extrema</title>
   </programme>
   <programme start="20261225203100 +0000" stop="20261225221800 +0000" channel="custom-1212">
     <title lang="es">El gato con botas: El último deseo</title>
@@ -48733,7 +48333,7 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261225212553 -0300" stop="20261225231155 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261225212552 -0300" stop="20261225231154 -0300" channel="fmh-movies.teleclub">
     <title>Pequeños Gigantes</title>
   </programme>
   <programme start="20261225212800 +0000" stop="20261225215600 +0000" channel="custom-1089">
@@ -49448,6 +49048,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261225215800 -0300" stop="20261225233445 -0300" channel="fmh-family.teleclub">
+    <title>Bobby Z Identidad Extrema</title>
   </programme>
   <programme start="20261225215900 +0000" stop="20261225230000 +0000" channel="NAT.GEO.HD.(Nat.Geo.HD).pe">
     <title lang="es">Tesoros perdidos de Roma</title>
@@ -50187,9 +49790,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261225220832 -0300" stop="20261225234140 -0300" channel="fmh-family.teleclub">
-    <title>Inside out</title>
   </programme>
   <programme start="20261225221000 +0000" stop="20261225230500 +0000" channel="TELEMUNDO.(Telemundo).pe">
     <title lang="es">Caso cerrado</title>
@@ -52111,7 +51711,7 @@
     <category>family</category>
     <icon src="https://iptv-epg.org/images/jETakiqAHv_tK7a0eKlSVNG_-dFo3LXMTVI1LvlN7j40TJSbwFKkeBCA49eHbRfO4kW8BhOy0pS-qiVlLvAguksf6pb3WrU_XTbhu50tQK8jgQyjQQ" />
   </programme>
-  <programme start="20261225231155 -0300" stop="20261226013928 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261225231154 -0300" stop="20261226013927 -0300" channel="fmh-movies.teleclub">
     <title>Perfume Historia de un Asesino</title>
   </programme>
   <programme start="20261225231200 +0000" stop="20261225231700 +0000" channel="custom-1220">
@@ -52803,6 +52403,9 @@
       <value>+18</value>
     </rating>
   </programme>
+  <programme start="20261225233550 -0300" stop="20261226010857 -0300" channel="fmh-family.teleclub">
+    <title>Inside out</title>
+  </programme>
   <programme start="20261225233600 +0000" stop="20261226000600 +0000" channel="DISNEY.JUNIOR.(DisneyJunior).pe">
     <title lang="es">MickeyMi pobre angelito</title>
     <desc lang="es">Los planes de Mickey cambian cuando Minnie le regala entradas para el Palacio de Hielo. Al quedarse atrás en medio de las prisas, Mickey y Pluto defienden su hogar de un mapache y una comadreja que acechan su banquete.</desc>
@@ -52978,9 +52581,6 @@
   </programme>
   <programme start="20261225234000 -0300" stop="20261226011400 -0300" channel="208dtv.cl">
     <title>Cuando pienso en la Navidad</title>
-  </programme>
-  <programme start="20261225234254 -0300" stop="20261226010633 -0300" channel="fmh-family.teleclub">
-    <title>Doctor Proctor Fart Powder</title>
   </programme>
   <programme start="20261225234300 -0300" stop="20261226011200 -0300" channel="590">
     <title>El último recurso</title>
@@ -55879,9 +55479,6 @@
       <value>TVY7</value>
     </rating>
   </programme>
-  <programme start="20261226010748 -0300" stop="20261226024156 -0300" channel="fmh-family.teleclub">
-    <title>De Ladron A Policia</title>
-  </programme>
   <programme start="20261226010800 +0000" stop="20261226011100 +0000" channel="custom-1220">
     <title lang="es">Cierra tus ojos</title>
     <desc lang="es">Cierra tus ojos, recuéstate y relájate. Es hora de dormir.</desc>
@@ -55952,6 +55549,9 @@
     <episode-num system="xmltv_ns">2025.1224.</episode-num>
     <episode-num system="original-air-date">2012-12-30 00:00:00</episode-num>
     <previously-shown start="20121230000000" />
+  </programme>
+  <programme start="20261226011012 -0300" stop="20261226023351 -0300" channel="fmh-family.teleclub">
+    <title>Doctor Proctor Fart Powder</title>
   </programme>
   <programme start="20261226011100 +0000" stop="20261226011500 +0000" channel="custom-1220">
     <title lang="es">Cierra tus ojos</title>
@@ -56847,7 +56447,7 @@
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261226013928 -0300" stop="20261226033232 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226013927 -0300" stop="20261226033231 -0300" channel="fmh-movies.teleclub">
     <title>Persecusión Inminente</title>
   </programme>
   <programme start="20261226014000 +0000" stop="20261226023000 +0000" channel="custom-1009">
@@ -58485,6 +58085,9 @@
     <title lang="es">Mini beat power rockers</title>
     <sub-title lang="es">Solas tu y yo / Música enmascarada / ¡Adios, osito! / Melodía inolvidable / Un día de rodeo</sub-title>
   </programme>
+  <programme start="20261226023506 -0300" stop="20261226040914 -0300" channel="fmh-family.teleclub">
+    <title>De Ladron A Policia</title>
+  </programme>
   <programme start="20261226023600 +0000" stop="20261226023900 +0000" channel="custom-1220">
     <title lang="es">Kiku en casa</title>
     <desc lang="es">Hora de relajarse, detenerse y tranquilizarse. Imágenes y música relajantes son una excelente manera de prepararse para la cama.</desc>
@@ -58636,9 +58239,6 @@
   </programme>
   <programme start="20261226024200 -0300" stop="20261226041300 -0300" channel="590">
     <title>The Secrets of Sneaky Sex</title>
-  </programme>
-  <programme start="20261226024234 -0300" stop="20261226042559 -0300" channel="fmh-family.teleclub">
-    <title>The Truman Show</title>
   </programme>
   <programme start="20261226024300 +0000" stop="20261226030800 +0000" channel="disney-chanel.teleclub">
     <title lang="es">Amphibia</title>
@@ -60501,7 +60101,7 @@
     <category>Adventure</category>
     <icon src="https://iptv-epg.org/images/q2rsOLeAwNvEBWbMu_RmGpcJFZ0EqumfKVJ6ieZjEDP5RG-9QoZ9Uo1wE_EsAro480iA2VZONqTC12IXsxtv5GBeeT1K0u2d_Ainf5eJ4O7Xwnx1DPA" />
   </programme>
-  <programme start="20261226033232 -0300" stop="20261226050346 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226033231 -0300" stop="20261226050345 -0300" channel="fmh-movies.teleclub">
     <title>Pesadilla en la calle Elm</title>
   </programme>
   <programme start="20261226033400 +0000" stop="20261226035700 +0000" channel="disney-chanel.teleclub">
@@ -61660,6 +61260,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261226040951 -0300" stop="20261226055317 -0300" channel="fmh-family.teleclub">
+    <title>The Truman Show</title>
+  </programme>
   <programme start="20261226041000 +0000" stop="20261226050500 +0000" channel="209dtv.co">
     <title lang="es">CSI: Miami</title>
     <sub-title lang="es">Rush</sub-title>
@@ -61946,9 +61549,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261226042730 -0300" stop="20261226055344 -0300" channel="fmh-family.teleclub">
-    <title>La Autopsia de Jane Doe</title>
   </programme>
   <programme start="20261226042800 +0000" stop="20261226043200 +0000" channel="custom-1220">
     <title lang="es">Cierra tus ojos</title>
@@ -64050,7 +63650,7 @@
       <value>TVG</value>
     </rating>
   </programme>
-  <programme start="20261226050346 -0300" stop="20261226074212 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226050345 -0300" stop="20261226074211 -0300" channel="fmh-movies.teleclub">
     <title>Petroleo Sangriento</title>
   </programme>
   <programme start="20261226050400 +0000" stop="20261226050700 +0000" channel="custom-1220">
@@ -65256,8 +64856,8 @@
     <episode-num system="original-air-date">2022-05-16 00:00:00</episode-num>
     <previously-shown start="20220516000000" />
   </programme>
-  <programme start="20261226055452 -0300" stop="20261226072530 -0300" channel="fmh-family.teleclub">
-    <title>Leafie Una Gallina Salvaje</title>
+  <programme start="20261226055448 -0300" stop="20261226072102 -0300" channel="fmh-family.teleclub">
+    <title>La Autopsia de Jane Doe</title>
   </programme>
   <programme start="20261226055500 +0000" stop="20261226062000 +0000" channel="215dtv.cl">
     <title lang="es">South Park</title>
@@ -68300,6 +67900,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261226072210 -0300" stop="20261226085247 -0300" channel="fmh-family.teleclub">
+    <title>Leafie Una Gallina Salvaje</title>
+  </programme>
   <programme start="20261226072300 +0000" stop="20261226080700 +0000" channel="NAT.GEO.HD.(Nat.Geo.HD).pe">
     <title lang="es">Alerta Aeropuerto: Madrid</title>
     <sub-title lang="es">Sorpresa y media</sub-title>
@@ -68375,9 +67978,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261226072635 -0300" stop="20261226092115 -0300" channel="fmh-family.teleclub">
-    <title>Bajo el mismo techo</title>
   </programme>
   <programme start="20261226072700 +0000" stop="20261226081500 +0000" channel="custom-1054">
     <title lang="es">De mil a un millón</title>
@@ -68921,7 +68521,7 @@
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261226074212 -0300" stop="20261226085101 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226074211 -0300" stop="20261226085100 -0300" channel="fmh-movies.teleclub">
     <title>Pie pequeño En busca del valle encantado</title>
   </programme>
   <programme start="20261226074500 +0000" stop="20261226074800 +0000" channel="custom-1220">
@@ -70913,7 +70513,7 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261226085101 -0300" stop="20261226104637 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226085100 -0300" stop="20261226104636 -0300" channel="fmh-movies.teleclub">
     <title>Plan De Escape</title>
   </programme>
   <programme start="20261226085200 +0000" stop="20261226103900 +0000" channel="custom-1214">
@@ -70932,6 +70532,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261226085352 -0300" stop="20261226104833 -0300" channel="fmh-family.teleclub">
+    <title>Bajo el mismo techo</title>
   </programme>
   <programme start="20261226085500 +0000" stop="20261226092000 +0000" channel="NICK.JR.OTT.(Nick.Jr).pe">
     <title lang="es">Rubble &amp; Crew</title>
@@ -71930,9 +71533,6 @@
     <episode-num system="xmltv_ns">2025.1225.</episode-num>
     <episode-num system="original-air-date">2010-11-22 00:00:00</episode-num>
     <previously-shown start="20101122000000" />
-  </programme>
-  <programme start="20261226092229 -0300" stop="20261226105300 -0300" channel="fmh-family.teleclub">
-    <title>How Not to Marry a Princess</title>
   </programme>
   <programme start="20261226092300 +0000" stop="20261226094800 +0000" channel="custom-1089">
     <title>Teen Titans</title>
@@ -74430,7 +74030,7 @@
       <value>TVY7</value>
     </rating>
   </programme>
-  <programme start="20261226104637 -0300" stop="20261226122440 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226104636 -0300" stop="20261226122440 -0300" channel="fmh-movies.teleclub">
     <title>Plan De Vuelo</title>
   </programme>
   <programme start="20261226104800 +0000" stop="20261226110000 +0000" channel="custom-1212">
@@ -74470,6 +74070,9 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261226104947 -0300" stop="20261226122018 -0300" channel="fmh-family.teleclub">
+    <title>How Not to Marry a Princess</title>
   </programme>
   <programme start="20261226105000 +0000" stop="20261226111500 +0000" channel="NICK.JR.OTT.(Nick.Jr).pe">
     <title lang="es">Barbapapá: ¡Una gran familia!</title>
@@ -74514,9 +74117,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261226105415 -0300" stop="20261226130301 -0300" channel="fmh-family.teleclub">
-    <title>La Terminal</title>
   </programme>
   <programme start="20261226105500 +0000" stop="20261226112000 +0000" channel="215dtv.cl">
     <title lang="es">Lo más ridículo</title>
@@ -77822,6 +77422,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261226122133 -0300" stop="20261226143019 -0300" channel="fmh-family.teleclub">
+    <title>La Terminal</title>
+  </programme>
   <programme start="20261226122200 +0000" stop="20261226122400 +0000" channel="custom-1220">
     <title lang="es">Canciones &amp; rimas</title>
     <sub-title lang="es">Una patata, dos patatas</sub-title>
@@ -79351,9 +78954,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261226130339 -0300" stop="20261226144357 -0300" channel="fmh-family.teleclub">
-    <title>Session 9</title>
   </programme>
   <programme start="20261226130400 -0600" stop="20261226131700 -0600" channel="330dtv.co">
     <title lang="es">Mundo de Barney</title>
@@ -82135,6 +81735,9 @@
   <programme start="20261226143000 -0600" stop="20261226150000 -0600" channel="custom-1339">
     <title lang="es">En clave</title>
   </programme>
+  <programme start="20261226143056 -0300" stop="20261226161114 -0300" channel="fmh-family.teleclub">
+    <title>Session 9</title>
+  </programme>
   <programme start="20261226143100 +0000" stop="20261226151700 +0000" channel="HOME.&amp;amp;.HEALTH.HD.(Home&amp;amp;HealthHD).pe">
     <title lang="es">Remodelaciones con celebridades</title>
     <sub-title lang="es">Cherly Hines regala la remodelación de un garaje</sub-title>
@@ -82444,9 +82047,6 @@
   </programme>
   <programme start="20261226144500 -0600" stop="20261226154000 -0600" channel="custom-1337">
     <title lang="es">Banda y Max</title>
-  </programme>
-  <programme start="20261226144528 -0300" stop="20261226155417 -0300" channel="fmh-family.teleclub">
-    <title>Pie pequeño En busca del valle encantado</title>
   </programme>
   <programme start="20261226144600 +0000" stop="20261226145200 +0000" channel="custom-1220">
     <title lang="es">Billy Bam-Bam</title>
@@ -84553,9 +84153,6 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261226155525 -0300" stop="20261226172620 -0300" channel="fmh-family.teleclub">
-    <title>Doctor Proctor Buble in the Bath</title>
-  </programme>
   <programme start="20261226155600 +0000" stop="20261226164600 +0000" channel="ID.HD.-.INVESTIGATION.DISCOVERY.HD.(Invest.DiscoveryHD).pe">
     <title lang="es">Secretos del pantano</title>
     <sub-title lang="es">Sacada del pantano</sub-title>
@@ -85355,6 +84952,9 @@
   <programme start="20261226161200 -0600" stop="20261226170000 -0600" channel="custom-1026">
     <title lang="es">Maratón Los Rey</title>
   </programme>
+  <programme start="20261226161245 -0300" stop="20261226172135 -0300" channel="fmh-family.teleclub">
+    <title>Pie pequeño En busca del valle encantado</title>
+  </programme>
   <programme start="20261226161300 +0000" stop="20261226162300 +0000" channel="food-network.teleclub">
     <title lang="es">Los jóvenes titanes en acción</title>
     <sub-title lang="es">Lista de deseos</sub-title>
@@ -85582,7 +85182,7 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261226162658 -0300" stop="20261226182830 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226162658 -0300" stop="20261226182829 -0300" channel="fmh-movies.teleclub">
     <title>Presagio </title>
   </programme>
   <programme start="20261226162700 +0000" stop="20261226183300 +0000" channel="202dtv.pe">
@@ -87403,6 +87003,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261226172243 -0300" stop="20261226185338 -0300" channel="fmh-family.teleclub">
+    <title>Doctor Proctor Buble in the Bath</title>
+  </programme>
   <programme start="20261226172300 +0000" stop="20261226172700 +0000" channel="custom-1220">
     <title lang="es">¡Ahoy Lollipops!</title>
     <date>2026</date>
@@ -87489,9 +87092,6 @@
     <rating system="MPAA">
       <value>TVG</value>
     </rating>
-  </programme>
-  <programme start="20261226172725 -0300" stop="20261226185414 -0300" channel="fmh-family.teleclub">
-    <title>Una Boda Por Navidad</title>
   </programme>
   <programme start="20261226172800 +0000" stop="20261226181300 +0000" channel="custom-1054">
     <title lang="es">Mi casa en los suburbios</title>
@@ -89314,7 +88914,7 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261226182830 -0300" stop="20261226200048 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226182829 -0300" stop="20261226200047 -0300" channel="fmh-movies.teleclub">
     <title>Profecia del fin del mundo</title>
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="2047mvstr.pe">
@@ -89908,6 +89508,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261226185443 -0300" stop="20261226202132 -0300" channel="fmh-family.teleclub">
+    <title>Una Boda Por Navidad</title>
+  </programme>
   <programme start="20261226185500 +0000" stop="20261226213300 +0000" channel="217dtv.cl">
     <title lang="es">KingsmanEl servicio secreto</title>
     <desc lang="es">Una agencia de espías ultrasecreta recluta a un joven de la calle para su competitivo programa de entrenamiento, cuando un genio tecnológico amenaza al mundo.</desc>
@@ -89942,9 +89545,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261226185528 -0300" stop="20261226204445 -0300" channel="fmh-family.teleclub">
-    <title>El Precio del Mañana</title>
   </programme>
   <programme start="20261226185700 +0000" stop="20261226185900 +0000" channel="custom-1220">
     <title lang="es">Canciones &amp; rimas</title>
@@ -92385,7 +91985,7 @@
     <title lang="es">Caimanes de Barranquilla vs. Leones de Barranquilla</title>
     <sub-title lang="es">Béisbol Colombiano Liga Profesional</sub-title>
   </programme>
-  <programme start="20261226200048 -0300" stop="20261226214701 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226200047 -0300" stop="20261226214701 -0300" channel="fmh-movies.teleclub">
     <title>Project Almanac</title>
   </programme>
   <programme start="20261226200100 +0000" stop="20261226205700 +0000" channel="custom-1246">
@@ -92780,6 +92380,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261226202246 -0300" stop="20261226221203 -0300" channel="fmh-family.teleclub">
+    <title>El Precio del Mañana</title>
   </programme>
   <programme start="20261226202300 +0000" stop="20261226223500 +0000" channel="202dtv.pe">
     <title lang="es">Home Alone</title>
@@ -93443,9 +93046,6 @@
   </programme>
   <programme start="20261226204500 -0300" stop="20261226210000 -0300" channel="trivu-tv.teleclub">
     <title>Sostenes al aire</title>
-  </programme>
-  <programme start="20261226204600 -0300" stop="20261226222702 -0300" channel="fmh-family.teleclub">
-    <title>Grandes Espias</title>
   </programme>
   <programme start="20261226204700 -0300" stop="20261226221600 -0300" channel="590">
     <title>El último recurso</title>
@@ -95133,7 +94733,7 @@
     <category>movie</category>
     <icon src="https://iptv-epg.org/images/pFVGMlArJ8Q09mxLxO3F9EEkI4s2fzZsXlueIiciXDUUloEKBigcer0R40JW9eeydNPUhZQohmexwaZbfTPP5DCRMtRDtjPS5dNvEGax4d98WUP59Qs" />
   </programme>
-  <programme start="20261226214701 -0300" stop="20261226235048 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226214701 -0300" stop="20261226235047 -0300" channel="fmh-movies.teleclub">
     <title>Prometeo</title>
   </programme>
   <programme start="20261226214800 -0600" stop="20261226223600 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
@@ -96051,6 +95651,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261226221318 -0300" stop="20261226235419 -0300" channel="fmh-family.teleclub">
+    <title>Grandes Espias</title>
+  </programme>
   <programme start="20261226221400 +0000" stop="20261226222400 +0000" channel="custom-1243">
     <title>El campamento de Lazlo</title>
     <desc>El Campamento Kidney no sabe qué hacer con su nuevo scout. Lazlo es un mono de espíritu libre que junto a sus amigos, Clam el rinoceronte albino y Raj el elefante, tratarán de molestar a Lumpus, el estricto jefe de la tropa.</desc>
@@ -96278,9 +95881,6 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
-  </programme>
-  <programme start="20261226222739 -0300" stop="20261227001853 -0300" channel="fmh-family.teleclub">
-    <title>El Cuerpo</title>
   </programme>
   <programme start="20261226222900 +0000" stop="20261227010000 +0000" channel="custom-1225">
     <title lang="es">Spider-Man: Un nuevo día</title>
@@ -98754,7 +98354,7 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261226235048 -0300" stop="20261227015434 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261226235047 -0300" stop="20261227015434 -0300" channel="fmh-movies.teleclub">
     <title>Prometheus </title>
   </programme>
   <programme start="20261226235100 +0000" stop="20261227012800 +0000" channel="custom-1212">
@@ -98799,6 +98399,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261226235457 -0300" stop="20261227014610 -0300" channel="fmh-family.teleclub">
+    <title>El Cuerpo</title>
   </programme>
   <programme start="20261226235500 +0000" stop="20261227020000 +0000" channel="custom-1231">
     <title>Bugonia</title>
@@ -99816,9 +99419,6 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
-  </programme>
-  <programme start="20261227002024 -0300" stop="20261227015048 -0300" channel="fmh-family.teleclub">
-    <title>Me Enamore De Un Maniqui</title>
   </programme>
   <programme start="20261227002100 +0000" stop="20261227011500 +0000" channel="HISTORY.CHANNEL.HD.(HistoryHD).pe">
     <title lang="es">Lo mejor de El precio de la historia</title>
@@ -102560,6 +102160,9 @@
       <value>AGE228</value>
     </rating>
   </programme>
+  <programme start="20261227014741 -0300" stop="20261227031806 -0300" channel="fmh-family.teleclub">
+    <title>Me Enamore De Un Maniqui</title>
+  </programme>
   <programme start="20261227014800 +0000" stop="20261227020200 +0000" channel="custom-1243">
     <title>Escuadrón del tiempo</title>
     <desc>El Escuadrón del Tiempo es una organización del futuro encargada de corregir los errores históricos del pasado para evitar que cambien el futuro y afecten al presente de los protagonistas.</desc>
@@ -102630,9 +102233,6 @@
   <programme start="20261227015100 -0300" stop="20261227031600 -0300" channel="590">
     <title>Sexo de venganza 2: Sloppy Seconds</title>
   </programme>
-  <programme start="20261227015156 -0300" stop="20261227033326 -0300" channel="fmh-family.teleclub">
-    <title>Zona Mortal</title>
-  </programme>
   <programme start="20261227015300 +0000" stop="20261227020400 +0000" channel="food-network.teleclub">
     <title lang="es">Un show más: Las cintas perdidas</title>
     <sub-title lang="es">Bloqueo de artista</sub-title>
@@ -102666,7 +102266,7 @@
     <episode-num system="original-air-date">2010-11-22 00:00:00</episode-num>
     <previously-shown start="20101122000000" />
   </programme>
-  <programme start="20261227015434 -0300" stop="20261227033627 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261227015434 -0300" stop="20261227033626 -0300" channel="fmh-movies.teleclub">
     <title>Psychokinesis</title>
   </programme>
   <programme start="20261227015500 +0000" stop="20261227025000 +0000" channel="865mvstr.cl">
@@ -105444,6 +105044,9 @@
   <programme start="20261227031900 -0300" stop="20261227044900 -0300" channel="589">
     <title>4 Tetonas Fuera de Control</title>
   </programme>
+  <programme start="20261227031914 -0300" stop="20261227050044 -0300" channel="fmh-family.teleclub">
+    <title>Zona Mortal</title>
+  </programme>
   <programme start="20261227032000 +0000" stop="20261227041000 +0000" channel="209dtv.co">
     <title lang="es">CSI: Miami</title>
     <sub-title lang="es">Down to the Wire</sub-title>
@@ -105908,9 +105511,6 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261227033431 -0300" stop="20261227051205 -0300" channel="fmh-family.teleclub">
-    <title>Un ratoncito duro de cazar </title>
-  </programme>
   <programme start="20261227033500 +0000" stop="20261227035500 +0000" channel="215dtv.cl">
     <title lang="es">South Park</title>
     <sub-title lang="es">Los monopatines</sub-title>
@@ -105991,7 +105591,7 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261227033627 -0300" stop="20261227061054 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261227033626 -0300" stop="20261227061053 -0300" channel="fmh-movies.teleclub">
     <title>Pulp Fiction</title>
   </programme>
   <programme start="20261227033700 +0000" stop="20261227042400 +0000" channel="HISTORY.2.HD.(H2.HD).pe">
@@ -109229,6 +108829,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227050149 -0300" stop="20261227063923 -0300" channel="fmh-family.teleclub">
+    <title>Un ratoncito duro de cazar </title>
+  </programme>
   <programme start="20261227050200 +0000" stop="20261227110000 +0000" channel="congreso-tv.teleclub">
     <title lang="es">Plenaria de Senado</title>
     <desc lang="es">Transmisión de la sesión plenaria del Senado.</desc>
@@ -109472,9 +109075,6 @@
     <rating system="MJColombia">
       <value>AGE228</value>
     </rating>
-  </programme>
-  <programme start="20261227051319 -0300" stop="20261227070748 -0300" channel="fmh-family.teleclub">
-    <title>Ese es mi Hijo</title>
   </programme>
   <programme start="20261227051400 +0000" stop="20261227052600 +0000" channel="food-network.teleclub">
     <title lang="es">Escandalosos</title>
@@ -111184,7 +110784,7 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261227061054 -0300" stop="20261227081303 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261227061053 -0300" stop="20261227081302 -0300" channel="fmh-movies.teleclub">
     <title>Punto De Quiebre</title>
   </programme>
   <programme start="20261227061100 +0000" stop="20261227061400 +0000" channel="custom-1220">
@@ -112045,6 +111645,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261227064037 -0300" stop="20261227083506 -0300" channel="fmh-family.teleclub">
+    <title>Ese es mi Hijo</title>
   </programme>
   <programme start="20261227064100 +0000" stop="20261227064400 +0000" channel="custom-1220">
     <title lang="es">Cierra tus ojos</title>
@@ -112936,9 +112539,6 @@
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261227070903 -0300" stop="20261227082043 -0300" channel="fmh-family.teleclub">
-    <title>Operacion Artico</title>
-  </programme>
   <programme start="20261227071000 +0000" stop="20261227073500 +0000" channel="207dtv">
     <title lang="es">¿Quién da má$?</title>
     <sub-title lang="es">Drama y más drama</sub-title>
@@ -113392,7 +112992,7 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261227072900 -0300" stop="20261227082043 -0300" channel="590">
+  <programme start="20261227072900 -0300" stop="20261227085900 -0300" channel="590">
     <title>Acábate dentro de mí: Necesito sentirlo</title>
   </programme>
   <programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="2047mvstr.pe">
@@ -113706,7 +113306,7 @@
   <programme start="20261227073000 -0300" stop="20261227075600 -0300" channel="589">
     <title>Spa X</title>
   </programme>
-  <programme start="20261227073000 -0300" stop="20261227082043 -0300" channel="custom-1233">
+  <programme start="20261227073000 -0300" stop="20261227091500 -0300" channel="custom-1233">
     <title>Challenge Mallorca, masculino: Trofeo Andratx - Pollença</title>
   </programme>
   <programme start="20261227073000 -0300" stop="20261227074500 -0300" channel="trivu-tv.teleclub">
@@ -114167,7 +113767,7 @@
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261227075600 -0300" stop="20261227082043 -0300" channel="589">
+  <programme start="20261227075600 -0300" stop="20261227082200 -0300" channel="589">
     <title>Spa X</title>
   </programme>
   <programme start="20261227075900 +0000" stop="20261227080300 +0000" channel="custom-1220">
@@ -114615,13 +114215,16 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261227080000 -0300" stop="20261227082043 -0300" channel="208dtv.cl">
+  <programme start="20261227080000 -0300" stop="20261227083000 -0300" channel="208dtv.cl">
     <title>The IT Men</title>
   </programme>
-  <programme start="20261227080000 -0300" stop="20261227082043 -0300" channel="custom-1238">
+  <programme start="20261227080000 -0300" stop="20261227082700 -0300" channel="custom-1238">
     <title>Messi: Last Dance Barcelona 20/21</title>
   </programme>
-  <programme start="20261227080000 -0300" stop="20261227082043 -0300" channel="movistar.lch7110">
+  <programme start="20261227080000 -0300" stop="20261227090000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261227080000 -0300" stop="20261227090000 -0300" channel="movistar.lch7110">
     <title>Protagonistas</title>
   </programme>
   <programme start="20261227080000 -0300" stop="20261227081500 -0300" channel="trivu-tv.teleclub">
@@ -114869,7 +114472,7 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261227081303 -0300" stop="20261227082043 -0300" channel="fmh-movies.teleclub">
+  <programme start="20261227081302 -0300" stop="20261227102330 -0300" channel="fmh-movies.teleclub">
     <title>Rápidos Y Furiosos 5</title>
   </programme>
   <programme start="20261227081500 +0000" stop="20261227084500 +0000" channel="627">
@@ -114917,7 +114520,7 @@
     <episode-num system="original-air-date">2024-09-29 00:00:00</episode-num>
     <previously-shown start="20240929000000" />
   </programme>
-  <programme start="20261227081500 -0300" stop="20261227082043 -0300" channel="trivu-tv.teleclub">
+  <programme start="20261227081500 -0300" stop="20261227083000 -0300" channel="trivu-tv.teleclub">
     <title>Hey Bear</title>
   </programme>
   <programme start="20261227081500 -0600" stop="20261227083000 -0600" channel="custom-1339">
@@ -115035,6 +114638,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227082200 -0300" stop="20261227084800 -0300" channel="589">
+    <title>Spa X</title>
+  </programme>
   <programme start="20261227082300 +0000" stop="20261227083000 +0000" channel="france-24-espanol.ar">
     <title>Economía</title>
     <desc>Para saber todo sobre la actualidad económica del día, los periodistas de France 24 analizan los tipos de cambio de las principales divisas mundiales y los movimientos de la globalización económica.</desc>
@@ -115099,6 +114705,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261227082700 -0300" stop="20261227103000 -0300" channel="custom-1238">
+    <title>X Torneo Internacional U-12, Fase de Grupos: Equipos por anunciar</title>
   </programme>
   <programme start="20261227082800 +0000" stop="20261227083300 +0000" channel="custom-1220">
     <title lang="es">Mona &amp; Sketch</title>
@@ -115372,6 +114981,12 @@
     <episode-num system="original-air-date">2006-03-13 00:00:00</episode-num>
     <previously-shown start="20060313000000" />
   </programme>
+  <programme start="20261227083000 -0300" stop="20261227090000 -0300" channel="208dtv.cl">
+    <title>The Slumber Party</title>
+  </programme>
+  <programme start="20261227083000 -0300" stop="20261227084500 -0300" channel="trivu-tv.teleclub">
+    <title>Hey Bear</title>
+  </programme>
   <programme start="20261227083000 -0600" stop="20261227084500 -0600" channel="custom-1339">
     <title lang="es">Cuatro reinos</title>
   </programme>
@@ -115466,6 +115081,9 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261227083620 -0300" stop="20261227100312 -0300" channel="fmh-family.teleclub">
+    <title>Operacion Artico</title>
   </programme>
   <programme start="20261227083700 +0000" stop="20261227090000 +0000" channel="custom-1089">
     <title>Ed, Edd 'n Eddy</title>
@@ -115635,6 +115253,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261227084500 -0300" stop="20261227090000 -0300" channel="trivu-tv.teleclub">
+    <title>Hey Bear</title>
+  </programme>
   <programme start="20261227084500 -0600" stop="20261227091500 -0600" channel="custom-1337">
     <title lang="es">2X1 Bandamax</title>
   </programme>
@@ -115686,6 +115307,9 @@
     <rating system="MPAA">
       <value>TVG</value>
     </rating>
+  </programme>
+  <programme start="20261227084800 -0300" stop="20261227091400 -0300" channel="589">
+    <title>SexArt</title>
   </programme>
   <programme start="20261227084900 +0000" stop="20261227090000 +0000" channel="custom-1220">
     <title lang="es">Rastro de caracol</title>
@@ -115851,6 +115475,9 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261227085900 -0300" stop="20261227102900 -0300" channel="590">
+    <title>Esposas reales, tríos reales, realmente agradables</title>
   </programme>
   <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="1513dtv.cl">
     <title lang="es">Wrong Turn</title>
@@ -116412,6 +116039,18 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227090000 -0300" stop="20261227092500 -0300" channel="208dtv.cl">
+    <title>V de venganza</title>
+  </programme>
+  <programme start="20261227090000 -0300" stop="20261227100000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261227090000 -0300" stop="20261227100000 -0300" channel="movistar.lch7110">
+    <title>Documentales</title>
+  </programme>
+  <programme start="20261227090000 -0300" stop="20261227091500 -0300" channel="trivu-tv.teleclub">
+    <title>La hora animada</title>
+  </programme>
   <programme start="20261227090000 -0600" stop="20261227094800 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
     <title lang="es">Códigos y Conspiraciones</title>
     <sub-title lang="es">Las Vegas</sub-title>
@@ -116596,6 +116235,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227091400 -0300" stop="20261227093700 -0300" channel="589">
+    <title>Neighborhood Rumors</title>
+  </programme>
   <programme start="20261227091500 +0000" stop="20261227093000 +0000" channel="2047mvstr.pe">
     <title lang="es">El mundo de Fredo Fox</title>
     <desc lang="es">Fredo recorre el mundo en busca de personas que ayudan a mejorar la vida de los demás.</desc>
@@ -116632,6 +116274,12 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261227091500 -0300" stop="20261227093000 -0300" channel="custom-1233">
+    <title>CONMEBOL Sudamericana: Atlético Mineiro vs. Boca Juniors</title>
+  </programme>
+  <programme start="20261227091500 -0300" stop="20261227093000 -0300" channel="trivu-tv.teleclub">
+    <title>La hora animada</title>
   </programme>
   <programme start="20261227091500 -0600" stop="20261227094000 -0600" channel="custom-1337">
     <title lang="es">Los Consagrados de Bandamax</title>
@@ -116839,6 +116487,9 @@
     <rating system="MPAA">
       <value>TVG</value>
     </rating>
+  </programme>
+  <programme start="20261227092500 -0300" stop="20261227094900 -0300" channel="208dtv.cl">
+    <title>Solovino paga</title>
   </programme>
   <programme start="20261227092700 +0000" stop="20261227094000 +0000" channel="food-network.teleclub">
     <title lang="es">El mundo de Craig</title>
@@ -117171,6 +116822,12 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227093000 -0300" stop="20261227100000 -0300" channel="custom-1233">
+    <title>Copa Davis Final 8</title>
+  </programme>
+  <programme start="20261227093000 -0300" stop="20261227094500 -0300" channel="trivu-tv.teleclub">
+    <title>La hora animada</title>
+  </programme>
   <programme start="20261227093000 -0600" stop="20261227100000 -0600" channel="custom-1276">
     <title lang="es">Guate música</title>
   </programme>
@@ -117257,6 +116914,9 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261227093700 -0300" stop="20261227100000 -0300" channel="589">
+    <title>Tramas Ardientes</title>
   </programme>
   <programme start="20261227093700 -0300" stop="20261227112600 -0300" channel="custom-1232">
     <title lang="es">Grey Gardens: diva por siempre</title>
@@ -117423,6 +117083,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261227094500 -0300" stop="20261227100000 -0300" channel="trivu-tv.teleclub">
+    <title>La hora animada</title>
+  </programme>
   <programme start="20261227094700 +0000" stop="20261227101100 +0000" channel="custom-1212">
     <title lang="es">Two and a Half Men</title>
     <sub-title lang="es">Carpet Burns and a Bite Mark</sub-title>
@@ -117443,6 +117106,9 @@
     <title lang="es">¿Quién será el más rudo?</title>
     <sub-title lang="es">Vidas peligrosas</sub-title>
     <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme start="20261227094900 -0300" stop="20261227101400 -0300" channel="208dtv.cl">
+    <title>Reina de la prepa</title>
   </programme>
   <programme start="20261227095000 +0000" stop="20261227101500 +0000" channel="207dtv">
     <title lang="es">¿Quién da má$?</title>
@@ -118062,6 +117728,21 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261227100000 -0300" stop="20261227113200 -0300" channel="589">
+    <title>Bold desires</title>
+  </programme>
+  <programme start="20261227100000 -0300" stop="20261227130000 -0300" channel="custom-1233">
+    <title>Final 8, Final: Italy vs. Spain</title>
+  </programme>
+  <programme start="20261227100000 -0300" stop="20261227110000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261227100000 -0300" stop="20261227120000 -0300" channel="movistar.lch7110">
+    <title>Entre Nos</title>
+  </programme>
+  <programme start="20261227100000 -0300" stop="20261227101500 -0300" channel="trivu-tv.teleclub">
+    <title>La hora animada</title>
+  </programme>
   <programme start="20261227100000 -0600" stop="20261227103000 -0600" channel="custom-1042">
     <title lang="es">FIBA 3X3 Hong Kong</title>
     <desc lang="es">Revive lo mejor de los partidos disputados durante la parada en Hong Kong del FIBA 3X3 World Tour.</desc>
@@ -118103,6 +117784,9 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261227100349 -0300" stop="20261227120952 -0300" channel="fmh-family.teleclub">
+    <title>Posdata te Amo</title>
   </programme>
   <programme start="20261227100400 +0000" stop="20261227104900 +0000" channel="custom-1054">
     <title lang="es">Nuestro hogar frente al lago: renovación</title>
@@ -118323,6 +118007,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261227101400 -0300" stop="20261227104000 -0300" channel="208dtv.cl">
+    <title>Reina de la prepa</title>
+  </programme>
   <programme start="20261227101500 +0000" stop="20261227103500 +0000" channel="207dtv">
     <title lang="es">¿Quién da má$?</title>
     <sub-title lang="es">Espejito, espejito..</sub-title>
@@ -118379,6 +118066,9 @@
     <episode-num system="xmltv_ns">2025.1226.</episode-num>
     <episode-num system="original-air-date">2010-11-22 00:00:00</episode-num>
     <previously-shown start="20101122000000" />
+  </programme>
+  <programme start="20261227101500 -0300" stop="20261227103000 -0300" channel="trivu-tv.teleclub">
+    <title>La hora animada</title>
   </programme>
   <programme start="20261227101600 +0000" stop="20261227110000 +0000" channel="HISTORY.CHANNEL.HD.(HistoryHD).pe">
     <title lang="es">Lo mejor de El precio de la historia</title>
@@ -118509,6 +118199,9 @@
     <episode-num system="original-air-date">2022-05-16 00:00:00</episode-num>
     <previously-shown start="20220516000000" />
   </programme>
+  <programme start="20261227102330 -0300" stop="20261227115816 -0300" channel="fmh-movies.teleclub">
+    <title>Recien Casados</title>
+  </programme>
   <programme start="20261227102500 +0000" stop="20261227105000 +0000" channel="215dtv.cl">
     <title lang="es">Lo más ridículo</title>
     <desc lang="es">Un programa que recopila videos virales en los que la especie humana demuestra hasta dónde es capaz de llegar para alcanzar lo absurdo.</desc>
@@ -118626,6 +118319,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261227102900 -0300" stop="20261227115700 -0300" channel="590">
+    <title>Mi novio no tiene a..., ¡pero tú sí!</title>
   </programme>
   <programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="2047mvstr.pe">
     <title lang="es">Somos mujeres y hacemos ciencia en Perú</title>
@@ -118953,6 +118649,12 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227103000 -0300" stop="20261227110000 -0300" channel="custom-1238">
+    <title>Anuario 2026</title>
+  </programme>
+  <programme start="20261227103000 -0300" stop="20261227104500 -0300" channel="trivu-tv.teleclub">
+    <title>La hora animada</title>
+  </programme>
   <programme start="20261227103000 -0600" stop="20261227110000 -0600" channel="custom-1042">
     <title lang="es">FIBA 3X3 Hong Kong</title>
     <desc lang="es">Revive lo mejor de los partidos disputados durante la parada en Hong Kong del FIBA 3X3 World Tour.</desc>
@@ -119108,6 +118810,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227104000 -0300" stop="20261227121500 -0300" channel="208dtv.cl">
+    <title>Navidad en armonía</title>
+  </programme>
   <programme start="20261227104200 +0000" stop="20261227104700 +0000" channel="custom-1220">
     <title lang="es">Ratones constructores</title>
     <desc lang="es">Estos ratones se dedican a construir su nueva casita. Cuando un mensajero llega, todos dejan sus herramientas para averiguar que ha traído. Una vez el misterio es resuelto y el objeto está en su lugar, los ratones vuelven al trabajo.</desc>
@@ -119153,6 +118858,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261227104500 -0300" stop="20261227110000 -0300" channel="trivu-tv.teleclub">
+    <title>La hora animada</title>
   </programme>
   <programme start="20261227104600 +0000" stop="20261227105900 +0000" channel="custom-1243">
     <title>El campamento de Lazlo</title>
@@ -120130,6 +119838,15 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="custom-1238">
+    <title>Lo mejor de Dsports Fight: Anuario</title>
+  </programme>
+  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261227110000 -0300" stop="20261227111500 -0300" channel="trivu-tv.teleclub">
+    <title>La lista de Erick</title>
+  </programme>
   <programme start="20261227110000 -0600" stop="20261227130000 -0600" channel="custom-1042">
     <title lang="es">EuroLeague</title>
     <sub-title lang="es">Main court</sub-title>
@@ -120384,6 +120101,9 @@
     <episode-num system="xmltv_ns">2025.1226.</episode-num>
     <episode-num system="original-air-date">2017-08-19 00:00:00</episode-num>
     <previously-shown start="20170819000000" />
+  </programme>
+  <programme start="20261227111500 -0300" stop="20261227113000 -0300" channel="trivu-tv.teleclub">
+    <title>La lista de Erick</title>
   </programme>
   <programme start="20261227111600 +0000" stop="20261227112000 +0000" channel="custom-1220">
     <title lang="es">Stitches</title>
@@ -120973,6 +120693,9 @@
     <episode-num system="xmltv_ns">2025.1226.</episode-num>
     <previously-shown />
   </programme>
+  <programme start="20261227113000 -0300" stop="20261227114500 -0300" channel="trivu-tv.teleclub">
+    <title>La lista de Erick</title>
+  </programme>
   <programme start="20261227113000 -0600" stop="20261227120000 -0600" channel="custom-1339">
     <title lang="es">Dejémonos de vainas</title>
   </programme>
@@ -121012,6 +120735,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261227113200 -0300" stop="20261227130200 -0300" channel="589">
+    <title>College Au Pairs</title>
   </programme>
   <programme start="20261227113400 +0000" stop="20261227114500 +0000" channel="custom-1243">
     <title>Mi compañero de clase es un mono</title>
@@ -121185,6 +120911,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227114500 -0300" stop="20261227120000 -0300" channel="trivu-tv.teleclub">
+    <title>La lista de Erick</title>
+  </programme>
   <programme start="20261227114600 +0000" stop="20261227123200 +0000" channel="DISCOVERY.TURBO.(Disc.Turbo).pe">
     <title lang="es">Mexicánicos</title>
     <desc lang="es">Día a día en un taller de Guadalajara en donde todos usan su talento para crear vehículos con formas imposibles. Martín Vaca es un soñador que materializa cada una de sus locas invenciones y las de sus clientes.</desc>
@@ -121275,6 +121004,9 @@
       <value>TE</value>
     </rating>
   </programme>
+  <programme start="20261227115700 -0300" stop="20261227132500 -0300" channel="590">
+    <title>Cream-Filled Pornstars</title>
+  </programme>
   <programme start="20261227115800 +0000" stop="20261227122800 +0000" channel="disney-chanel.teleclub">
     <title lang="es">Gravity Falls: Un verano de misterios</title>
     <sub-title lang="es">Hoy manda Mabel</sub-title>
@@ -121284,6 +121016,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261227115816 -0300" stop="20261227132815 -0300" channel="fmh-movies.teleclub">
+    <title>Resident Evil 3 Extincion</title>
   </programme>
   <programme start="20261227115900 +0000" stop="20261227120600 +0000" channel="custom-1243">
     <title>Hi Hi Puffy AmiYumi</title>
@@ -121931,6 +121666,18 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261227120000 -0300" stop="20261227132815 -0300" channel="custom-1238">
+    <title>Francia vs. Marruecos</title>
+  </programme>
+  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="custom-1334">
+    <title>Programación Infantil</title>
+  </programme>
+  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="movistar.lch7110">
+    <title>En Blanco y Negro</title>
+  </programme>
+  <programme start="20261227120000 -0300" stop="20261227121500 -0300" channel="trivu-tv.teleclub">
+    <title>Cartas sobre la mesa</title>
+  </programme>
   <programme start="20261227120000 -0600" stop="20261227130000 -0600" channel="custom-1060">
     <title lang="es">Casos de Familia</title>
   </programme>
@@ -122113,6 +121860,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261227121123 -0300" stop="20261227132815 -0300" channel="fmh-family.teleclub">
+    <title>Escuela De Rock</title>
+  </programme>
   <programme start="20261227121200 +0000" stop="20261227130100 +0000" channel="HISTORY.CHANNEL.HD.(HistoryHD).pe">
     <title lang="es">Lo mejor de El precio de la historia</title>
     <title lang="en">Best of Pawn Stars</title>
@@ -122216,6 +121966,12 @@
     <episode-num system="xmltv_ns">2025.1226.</episode-num>
     <episode-num system="original-air-date">2017-09-24 00:00:00</episode-num>
     <previously-shown start="20170924000000" />
+  </programme>
+  <programme start="20261227121500 -0300" stop="20261227132815 -0300" channel="208dtv.cl">
+    <title>El segundo día de Navidad</title>
+  </programme>
+  <programme start="20261227121500 -0300" stop="20261227123000 -0300" channel="trivu-tv.teleclub">
+    <title>Cartas sobre la mesa</title>
   </programme>
   <programme start="20261227121700 +0000" stop="20261227123900 +0000" channel="custom-1054">
     <title lang="es">Nuestro hogar en la montaña</title>
@@ -122656,6 +122412,9 @@
     <desc lang="es">Programación oficial publicada en visionsurtv.pe/programacion/ Horario de Perú (America/Lima). La programación puede cambiar sin previo aviso.</desc>
     <category lang="es">Noticias</category>
   </programme>
+  <programme start="20261227123000 -0300" stop="20261227124500 -0300" channel="trivu-tv.teleclub">
+    <title>Cartas sobre la mesa</title>
+  </programme>
   <programme start="20261227123000 -0600" stop="20261227133000 -0600" channel="custom-1294">
     <title lang="es">Mineria Responsable</title>
   </programme>
@@ -122898,6 +122657,9 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261227124500 -0300" stop="20261227130000 -0300" channel="trivu-tv.teleclub">
+    <title>Cartas sobre la mesa</title>
   </programme>
   <programme start="20261227124600 +0000" stop="20261227125200 +0000" channel="custom-1220">
     <title lang="es">Choopies</title>
@@ -123726,6 +123488,15 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261227130000 -0300" stop="20261227132815 -0300" channel="custom-1233">
+    <title>Final 8, Final: Italy vs. Spain</title>
+  </programme>
+  <programme start="20261227130000 -0300" stop="20261227132815 -0300" channel="movistar.lch7110">
+    <title>La Chola Capitalista</title>
+  </programme>
+  <programme start="20261227130000 -0300" stop="20261227131500 -0300" channel="trivu-tv.teleclub">
+    <title>La sudadera</title>
+  </programme>
   <programme start="20261227130000 -0600" stop="20261227134800 -0600" channel="DISCOVERY.SCIENCE.(Disc.Science).pe">
     <title lang="es">Planeta Energia</title>
     <episode-num system="onscreen">S1 E14</episode-num>
@@ -123813,6 +123584,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261227130200 -0300" stop="20261227132800 -0300" channel="589">
+    <title>SexArt</title>
   </programme>
   <programme start="20261227130300 +0000" stop="20261227153200 +0000" channel="217dtv.cl">
     <title lang="es">Violación de domicilio</title>
@@ -124166,6 +123940,9 @@
     <episode-num system="original-air-date">2017-09-24 00:00:00</episode-num>
     <previously-shown start="20170924000000" />
   </programme>
+  <programme start="20261227131500 -0300" stop="20261227132815 -0300" channel="trivu-tv.teleclub">
+    <title>La sudadera</title>
+  </programme>
   <programme start="20261227131600 +0000" stop="20261227133700 +0000" channel="custom-1212">
     <title lang="es">The Big Bang Theory</title>
     <sub-title lang="es">The Maternal Combustion</sub-title>
@@ -124426,6 +124203,9 @@
       <value>+14</value>
     </rating>
   </programme>
+  <programme start="20261227132500 -0300" stop="20261227132815 -0300" channel="590">
+    <title>Gran p..., gran a...</title>
+  </programme>
   <programme start="20261227132600 +0000" stop="20261227135000 +0000" channel="HISTORY.2.HD.(H2.HD).pe">
     <title lang="es">Una breve historia de...</title>
     <sub-title lang="es">Los reyes del kétchup</sub-title>
@@ -124485,6 +124265,9 @@
     <rating system="MJColombia">
       <value>TE</value>
     </rating>
+  </programme>
+  <programme start="20261227132800 -0300" stop="20261227132815 -0300" channel="589">
+    <title>Neighborhood Rumors</title>
   </programme>
   <programme start="20261227132900 +0000" stop="20261227135900 +0000" channel="disney-chanel.teleclub">
     <title lang="es">Phineas y Ferb</title>
