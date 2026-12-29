@@ -1,9 +1,9 @@
 {
-  "channels": 322,
-  "programmes": 21547,
-  "channels_with_programmes": 322,
+  "channels": 323,
+  "programmes": 20801,
+  "channels_with_programmes": 323,
   "real_epg_channels": 155,
-  "generic_epg_channels": 167,
+  "generic_epg_channels": 168,
   "missing_epg_channels": 0,
   "generic_channel_ids": [
     "Juntos-tv.teleclub",
@@ -30,6 +30,7 @@
     "custom-1023",
     "custom-1024",
     "custom-1025",
+    "custom-1031",
     "custom-1040",
     "custom-1041",
     "custom-1065",
@@ -37,8 +38,6 @@
     "custom-1102",
     "custom-1103",
     "custom-1105",
-    "custom-1107",
-    "custom-1108",
     "custom-1109",
     "custom-1114",
     "custom-1115",
@@ -59,6 +58,7 @@
     "custom-1218",
     "custom-1219",
     "custom-1221",
+    "custom-1234",
     "custom-1235",
     "custom-1245",
     "custom-1247",
@@ -118,6 +118,7 @@
     "mayna-tv.teleclub",
     "mega-tv-arequipa.teleclub",
     "mega-tv-jaen.teleclub",
+    "movistar.lch2219",
     "movistar.lch2357",
     "movistar.lch6309",
     "movistar.lch6311",
@@ -400,6 +401,10 @@
       "name": "Eros tv"
     },
     {
+      "id": "custom-1031",
+      "name": "ESPN 1"
+    },
+    {
       "id": "custom-1245",
       "name": "ESPN PREMIUM"
     },
@@ -438,10 +443,6 @@
     {
       "id": "Juntos-tv.teleclub",
       "name": "Juntos tv"
-    },
-    {
-      "id": "custom-1108",
-      "name": "KARIBEÑA TV"
     },
     {
       "id": "custom-1340",
@@ -498,6 +499,10 @@
     {
       "id": "regional-telesur-camana.teleclub",
       "name": "Monterrico tv"
+    },
+    {
+      "id": "custom-1234",
+      "name": "Movistar deportes"
     },
     {
       "id": "movistar.lch6519",
@@ -756,10 +761,6 @@
       "name": "TODO CINE"
     },
     {
-      "id": "custom-1107",
-      "name": "TOP LATINO TV"
-    },
-    {
       "id": "regional-atm-television.teleclub",
       "name": "Top tv aguaytia"
     },
@@ -830,6 +831,10 @@
     {
       "id": "custom-1017",
       "name": "WEST"
+    },
+    {
+      "id": "movistar.lch2219",
+      "name": "WILLAS TV"
     },
     {
       "id": "custom-1235",
